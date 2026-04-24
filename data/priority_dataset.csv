@@ -1,0 +1,1001 @@
+Package_ID,Package_Type,Product,Essentiality_Level,Deadline_hrs,Distance_km,Festival_Season,Essentiality_Score,Deadline_Score,Distance_Score,Festival_Score,Category_Priority_Score,Priority_Score,Priority_Class,Priority_Reason
+PKG_0001,Medical,Oxygen Mask,Life_Critical,4,5,No,45,20,10,0,0,75,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0002,Gifts,Flowers,Important,12,20,No,18,14,6,0,15,53,MEDIUM_PRIORITY,category-based priority
+PKG_0003,Groceries,Baby Food,Essential,36,60,No,30,8,3,0,12,53,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0004,Electronics,Television,Non_Essential,72,5,No,8,2,10,0,8,28,NORMAL,category-based priority
+PKG_0005,Gadgets,Bluetooth Speaker,Non_Essential,4,20,No,8,20,6,0,6,40,NORMAL,"category-based priority, urgent deadline"
+PKG_0006,Household,Bucket,Important,12,60,Yes,18,14,3,2,4,41,NORMAL,festival demand
+PKG_0007,Documents,Passport,Life_Critical,36,5,No,45,8,10,0,4,67,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0008,Medical,Bandage,Life_Critical,72,20,No,45,2,6,0,0,53,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0009,Gifts,Perfume,Important,4,60,No,18,20,3,0,15,56,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0010,Groceries,Rice,Essential,12,5,No,30,14,10,0,12,66,HIGH_PRIORITY,"essential item, category-based priority"
+PKG_0011,Electronics,Laptop,Non_Essential,36,20,Yes,8,8,6,6,8,36,NORMAL,festival demand
+PKG_0012,Gadgets,Earbuds,Non_Essential,72,60,No,8,2,3,0,6,19,NORMAL,category-based priority
+PKG_0013,Household,Toothpaste,Important,4,5,No,18,20,10,0,4,52,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0014,Documents,Passport,Life_Critical,12,20,No,45,14,6,0,4,69,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0015,Medical,Ventilator,Life_Critical,36,60,No,45,8,3,0,0,56,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0016,Gifts,Crackers,Important,72,5,Yes,18,2,10,18,15,63,MEDIUM_PRIORITY,festival demand
+PKG_0017,Groceries,Milk,Essential,4,20,No,30,20,6,0,12,68,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0018,Electronics,Mobile Phone,Non_Essential,12,60,No,8,14,3,0,8,33,NORMAL,category-based priority
+PKG_0019,Gadgets,Smart Watch,Non_Essential,36,5,No,8,8,10,0,6,32,NORMAL,category-based priority
+PKG_0020,Household,Detergent,Important,72,20,No,18,2,6,0,4,30,NORMAL,category-based priority
+PKG_0021,Documents,Passport,Life_Critical,4,60,Yes,45,20,3,2,4,74,HIGH_PRIORITY,"life-critical item, festival demand, urgent deadline, important document"
+PKG_0022,Medical,Insulin,Life_Critical,12,5,No,45,14,10,0,0,69,HIGH_PRIORITY,"medical delivery, life-critical item"
+PKG_0023,Gifts,Flowers,Important,36,20,No,18,8,6,0,15,47,MEDIUM_PRIORITY,category-based priority
+PKG_0024,Groceries,Baby Food,Essential,72,60,No,30,2,3,0,12,47,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0025,Electronics,Television,Non_Essential,4,5,No,8,20,10,0,8,46,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0026,Gadgets,Bluetooth Speaker,Non_Essential,12,20,Yes,8,14,6,4,6,38,NORMAL,festival demand
+PKG_0027,Household,Bucket,Important,36,60,No,18,8,3,0,4,33,NORMAL,category-based priority
+PKG_0028,Documents,Passport,Life_Critical,72,5,No,45,2,10,0,4,61,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0029,Medical,Oxygen Mask,Life_Critical,4,20,No,45,20,6,0,0,71,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0030,Gifts,Perfume,Important,12,60,No,18,14,3,0,15,50,MEDIUM_PRIORITY,category-based priority
+PKG_0031,Groceries,Rice,Essential,36,5,Yes,30,8,10,12,12,72,HIGH_PRIORITY,"essential item, festival demand"
+PKG_0032,Electronics,Laptop,Non_Essential,72,20,No,8,2,6,0,8,24,NORMAL,category-based priority
+PKG_0033,Gadgets,Earbuds,Non_Essential,4,60,No,8,20,3,0,6,37,NORMAL,"category-based priority, urgent deadline"
+PKG_0034,Household,Toothpaste,Important,12,5,No,18,14,10,0,4,46,MEDIUM_PRIORITY,category-based priority
+PKG_0035,Documents,Passport,Life_Critical,36,20,No,45,8,6,0,4,63,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0036,Medical,Bandage,Life_Critical,72,60,No,45,2,3,0,0,50,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0037,Gifts,Crackers,Important,4,5,No,18,20,10,0,15,63,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0038,Groceries,Milk,Essential,12,20,No,30,14,6,0,12,62,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0039,Electronics,Mobile Phone,Non_Essential,36,60,No,8,8,3,0,8,27,NORMAL,category-based priority
+PKG_0040,Gadgets,Smart Watch,Non_Essential,72,5,No,8,2,10,0,6,26,NORMAL,category-based priority
+PKG_0041,Household,Detergent,Important,4,20,Yes,18,20,6,2,4,50,MEDIUM_PRIORITY,"festival demand, urgent deadline"
+PKG_0042,Documents,Passport,Life_Critical,12,60,No,45,14,3,0,4,66,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0043,Medical,Ventilator,Life_Critical,36,5,No,45,8,10,0,0,63,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0044,Gifts,Flowers,Important,72,20,No,18,2,6,0,15,41,NORMAL,category-based priority
+PKG_0045,Groceries,Baby Food,Essential,4,60,No,30,20,3,0,12,65,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0046,Electronics,Television,Non_Essential,12,5,Yes,8,14,10,6,8,46,MEDIUM_PRIORITY,festival demand
+PKG_0047,Gadgets,Bluetooth Speaker,Non_Essential,36,20,No,8,8,6,0,6,28,NORMAL,category-based priority
+PKG_0048,Household,Bucket,Important,72,60,No,18,2,3,0,4,27,NORMAL,category-based priority
+PKG_0049,Documents,Passport,Life_Critical,4,5,No,45,20,10,0,4,79,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0050,Medical,Insulin,Life_Critical,12,20,No,45,14,6,0,0,65,HIGH_PRIORITY,"medical delivery, life-critical item"
+PKG_0051,Gifts,Perfume,Important,36,60,Yes,18,8,3,18,15,62,MEDIUM_PRIORITY,festival demand
+PKG_0052,Groceries,Rice,Essential,72,5,No,30,2,10,0,12,54,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0053,Electronics,Laptop,Non_Essential,4,20,No,8,20,6,0,8,42,NORMAL,"category-based priority, urgent deadline"
+PKG_0054,Gadgets,Earbuds,Non_Essential,12,60,No,8,14,3,0,6,31,NORMAL,category-based priority
+PKG_0055,Household,Toothpaste,Important,36,5,No,18,8,10,0,4,40,NORMAL,category-based priority
+PKG_0056,Documents,Passport,Life_Critical,72,20,Yes,45,2,6,2,4,59,MEDIUM_PRIORITY,"life-critical item, festival demand, important document"
+PKG_0057,Medical,Oxygen Mask,Life_Critical,4,60,No,45,20,3,0,0,68,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0058,Gifts,Crackers,Important,12,5,No,18,14,10,0,15,57,MEDIUM_PRIORITY,category-based priority
+PKG_0059,Groceries,Milk,Essential,36,20,No,30,8,6,0,12,56,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0060,Electronics,Mobile Phone,Non_Essential,72,60,No,8,2,3,0,8,21,NORMAL,category-based priority
+PKG_0061,Gadgets,Smart Watch,Non_Essential,4,5,Yes,8,20,10,4,6,48,MEDIUM_PRIORITY,"festival demand, urgent deadline"
+PKG_0062,Household,Detergent,Important,12,20,No,18,14,6,0,4,42,NORMAL,category-based priority
+PKG_0063,Documents,Passport,Life_Critical,36,60,No,45,8,3,0,4,60,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0064,Medical,Bandage,Life_Critical,72,5,No,45,2,10,0,0,57,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0065,Gifts,Flowers,Important,4,20,No,18,20,6,0,15,59,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0066,Groceries,Baby Food,Essential,12,60,Yes,30,14,3,12,12,71,HIGH_PRIORITY,"essential item, festival demand"
+PKG_0067,Electronics,Television,Non_Essential,36,5,No,8,8,10,0,8,34,NORMAL,category-based priority
+PKG_0068,Gadgets,Bluetooth Speaker,Non_Essential,72,20,No,8,2,6,0,6,22,NORMAL,category-based priority
+PKG_0069,Household,Bucket,Important,4,60,No,18,20,3,0,4,45,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0070,Documents,Passport,Life_Critical,12,5,No,45,14,10,0,4,73,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0071,Medical,Ventilator,Life_Critical,36,20,No,45,8,6,0,0,59,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0072,Gifts,Perfume,Important,72,60,No,18,2,3,0,15,38,NORMAL,category-based priority
+PKG_0073,Groceries,Rice,Essential,4,5,No,30,20,10,0,12,72,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0074,Electronics,Laptop,Non_Essential,12,20,No,8,14,6,0,8,36,NORMAL,category-based priority
+PKG_0075,Gadgets,Earbuds,Non_Essential,36,60,No,8,8,3,0,6,25,NORMAL,category-based priority
+PKG_0076,Household,Toothpaste,Important,72,5,Yes,18,2,10,2,4,36,NORMAL,festival demand
+PKG_0077,Documents,Passport,Life_Critical,4,20,No,45,20,6,0,4,75,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0078,Medical,Insulin,Life_Critical,12,60,No,45,14,3,0,0,62,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0079,Gifts,Crackers,Important,36,5,No,18,8,10,0,15,51,MEDIUM_PRIORITY,category-based priority
+PKG_0080,Groceries,Milk,Essential,72,20,No,30,2,6,0,12,50,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0081,Electronics,Mobile Phone,Non_Essential,4,60,Yes,8,20,3,6,8,45,MEDIUM_PRIORITY,"festival demand, urgent deadline"
+PKG_0082,Gadgets,Smart Watch,Non_Essential,12,5,No,8,14,10,0,6,38,NORMAL,category-based priority
+PKG_0083,Household,Detergent,Important,36,20,No,18,8,6,0,4,36,NORMAL,category-based priority
+PKG_0084,Documents,Passport,Life_Critical,72,60,No,45,2,3,0,4,54,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0085,Medical,Oxygen Mask,Life_Critical,4,5,No,45,20,10,0,0,75,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0086,Gifts,Flowers,Important,12,20,Yes,18,14,6,18,15,71,HIGH_PRIORITY,festival demand
+PKG_0087,Groceries,Baby Food,Essential,36,60,No,30,8,3,0,12,53,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0088,Electronics,Television,Non_Essential,72,5,No,8,2,10,0,8,28,NORMAL,category-based priority
+PKG_0089,Gadgets,Bluetooth Speaker,Non_Essential,4,20,No,8,20,6,0,6,40,NORMAL,"category-based priority, urgent deadline"
+PKG_0090,Household,Bucket,Important,12,60,No,18,14,3,0,4,39,NORMAL,category-based priority
+PKG_0091,Documents,Passport,Life_Critical,36,5,Yes,45,8,10,2,4,69,HIGH_PRIORITY,"life-critical item, festival demand, important document"
+PKG_0092,Medical,Bandage,Life_Critical,72,20,No,45,2,6,0,0,53,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0093,Gifts,Perfume,Important,4,60,No,18,20,3,0,15,56,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0094,Groceries,Rice,Essential,12,5,No,30,14,10,0,12,66,HIGH_PRIORITY,"essential item, category-based priority"
+PKG_0095,Electronics,Laptop,Non_Essential,36,20,No,8,8,6,0,8,30,NORMAL,category-based priority
+PKG_0096,Gadgets,Earbuds,Non_Essential,72,60,Yes,8,2,3,4,6,23,NORMAL,festival demand
+PKG_0097,Household,Toothpaste,Important,4,5,No,18,20,10,0,4,52,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0098,Documents,Passport,Life_Critical,12,20,No,45,14,6,0,4,69,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0099,Medical,Ventilator,Life_Critical,36,60,No,45,8,3,0,0,56,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0100,Gifts,Crackers,Important,72,5,No,18,2,10,0,15,45,MEDIUM_PRIORITY,category-based priority
+PKG_0101,Groceries,Milk,Essential,4,20,Yes,30,20,6,12,12,80,HIGH_PRIORITY,"essential item, festival demand, urgent deadline"
+PKG_0102,Electronics,Mobile Phone,Non_Essential,12,60,No,8,14,3,0,8,33,NORMAL,category-based priority
+PKG_0103,Gadgets,Smart Watch,Non_Essential,36,5,No,8,8,10,0,6,32,NORMAL,category-based priority
+PKG_0104,Household,Detergent,Important,72,20,No,18,2,6,0,4,30,NORMAL,category-based priority
+PKG_0105,Documents,Passport,Life_Critical,4,60,No,45,20,3,0,4,72,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0106,Medical,Insulin,Life_Critical,12,5,No,45,14,10,0,0,69,HIGH_PRIORITY,"medical delivery, life-critical item"
+PKG_0107,Gifts,Flowers,Important,36,20,No,18,8,6,0,15,47,MEDIUM_PRIORITY,category-based priority
+PKG_0108,Groceries,Baby Food,Essential,72,60,No,30,2,3,0,12,47,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0109,Electronics,Television,Non_Essential,4,5,No,8,20,10,0,8,46,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0110,Gadgets,Bluetooth Speaker,Non_Essential,12,20,No,8,14,6,0,6,34,NORMAL,category-based priority
+PKG_0111,Household,Bucket,Important,36,60,Yes,18,8,3,2,4,35,NORMAL,festival demand
+PKG_0112,Documents,Passport,Life_Critical,72,5,No,45,2,10,0,4,61,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0113,Medical,Oxygen Mask,Life_Critical,4,20,No,45,20,6,0,0,71,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0114,Gifts,Perfume,Important,12,60,No,18,14,3,0,15,50,MEDIUM_PRIORITY,category-based priority
+PKG_0115,Groceries,Rice,Essential,36,5,No,30,8,10,0,12,60,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0116,Electronics,Laptop,Non_Essential,72,20,Yes,8,2,6,6,8,30,NORMAL,festival demand
+PKG_0117,Gadgets,Earbuds,Non_Essential,4,60,No,8,20,3,0,6,37,NORMAL,"category-based priority, urgent deadline"
+PKG_0118,Household,Toothpaste,Important,12,5,No,18,14,10,0,4,46,MEDIUM_PRIORITY,category-based priority
+PKG_0119,Documents,Passport,Life_Critical,36,20,No,45,8,6,0,4,63,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0120,Medical,Bandage,Life_Critical,72,60,No,45,2,3,0,0,50,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0121,Gifts,Crackers,Important,4,5,Yes,18,20,10,18,15,81,HIGH_PRIORITY,"festival demand, urgent deadline"
+PKG_0122,Groceries,Milk,Essential,12,20,No,30,14,6,0,12,62,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0123,Electronics,Mobile Phone,Non_Essential,36,60,No,8,8,3,0,8,27,NORMAL,category-based priority
+PKG_0124,Gadgets,Smart Watch,Non_Essential,72,5,No,8,2,10,0,6,26,NORMAL,category-based priority
+PKG_0125,Household,Detergent,Important,4,20,No,18,20,6,0,4,48,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0126,Documents,Passport,Life_Critical,12,60,Yes,45,14,3,2,4,68,HIGH_PRIORITY,"life-critical item, festival demand, important document"
+PKG_0127,Medical,Ventilator,Life_Critical,36,5,No,45,8,10,0,0,63,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0128,Gifts,Flowers,Important,72,20,No,18,2,6,0,15,41,NORMAL,category-based priority
+PKG_0129,Groceries,Baby Food,Essential,4,60,No,30,20,3,0,12,65,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0130,Electronics,Television,Non_Essential,12,5,No,8,14,10,0,8,40,NORMAL,category-based priority
+PKG_0131,Gadgets,Bluetooth Speaker,Non_Essential,36,20,Yes,8,8,6,4,6,32,NORMAL,festival demand
+PKG_0132,Household,Bucket,Important,72,60,No,18,2,3,0,4,27,NORMAL,category-based priority
+PKG_0133,Documents,Passport,Life_Critical,4,5,No,45,20,10,0,4,79,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0134,Medical,Insulin,Life_Critical,12,20,No,45,14,6,0,0,65,HIGH_PRIORITY,"medical delivery, life-critical item"
+PKG_0135,Gifts,Perfume,Important,36,60,No,18,8,3,0,15,44,NORMAL,category-based priority
+PKG_0136,Groceries,Rice,Essential,72,5,Yes,30,2,10,12,12,66,HIGH_PRIORITY,"essential item, festival demand"
+PKG_0137,Electronics,Laptop,Non_Essential,4,20,No,8,20,6,0,8,42,NORMAL,"category-based priority, urgent deadline"
+PKG_0138,Gadgets,Earbuds,Non_Essential,12,60,No,8,14,3,0,6,31,NORMAL,category-based priority
+PKG_0139,Household,Toothpaste,Important,36,5,No,18,8,10,0,4,40,NORMAL,category-based priority
+PKG_0140,Documents,Passport,Life_Critical,72,20,No,45,2,6,0,4,57,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0141,Medical,Oxygen Mask,Life_Critical,4,60,No,45,20,3,0,0,68,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0142,Gifts,Crackers,Important,12,5,No,18,14,10,0,15,57,MEDIUM_PRIORITY,category-based priority
+PKG_0143,Groceries,Milk,Essential,36,20,No,30,8,6,0,12,56,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0144,Electronics,Mobile Phone,Non_Essential,72,60,No,8,2,3,0,8,21,NORMAL,category-based priority
+PKG_0145,Gadgets,Smart Watch,Non_Essential,4,5,No,8,20,10,0,6,44,NORMAL,"category-based priority, urgent deadline"
+PKG_0146,Household,Detergent,Important,12,20,Yes,18,14,6,2,4,44,NORMAL,festival demand
+PKG_0147,Documents,Passport,Life_Critical,36,60,No,45,8,3,0,4,60,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0148,Medical,Bandage,Life_Critical,72,5,No,45,2,10,0,0,57,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0149,Gifts,Flowers,Important,4,20,No,18,20,6,0,15,59,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0150,Groceries,Baby Food,Essential,12,60,No,30,14,3,0,12,59,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0151,Electronics,Television,Non_Essential,36,5,Yes,8,8,10,6,8,40,NORMAL,festival demand
+PKG_0152,Gadgets,Bluetooth Speaker,Non_Essential,72,20,No,8,2,6,0,6,22,NORMAL,category-based priority
+PKG_0153,Household,Bucket,Important,4,60,No,18,20,3,0,4,45,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0154,Documents,Passport,Life_Critical,12,5,No,45,14,10,0,4,73,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0155,Medical,Ventilator,Life_Critical,36,20,No,45,8,6,0,0,59,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0156,Gifts,Perfume,Important,72,60,Yes,18,2,3,18,15,56,MEDIUM_PRIORITY,festival demand
+PKG_0157,Groceries,Rice,Essential,4,5,No,30,20,10,0,12,72,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0158,Electronics,Laptop,Non_Essential,12,20,No,8,14,6,0,8,36,NORMAL,category-based priority
+PKG_0159,Gadgets,Earbuds,Non_Essential,36,60,No,8,8,3,0,6,25,NORMAL,category-based priority
+PKG_0160,Household,Toothpaste,Important,72,5,No,18,2,10,0,4,34,NORMAL,category-based priority
+PKG_0161,Documents,Passport,Life_Critical,4,20,Yes,45,20,6,2,4,77,HIGH_PRIORITY,"life-critical item, festival demand, urgent deadline, important document"
+PKG_0162,Medical,Insulin,Life_Critical,12,60,No,45,14,3,0,0,62,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0163,Gifts,Crackers,Important,36,5,No,18,8,10,0,15,51,MEDIUM_PRIORITY,category-based priority
+PKG_0164,Groceries,Milk,Essential,72,20,No,30,2,6,0,12,50,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0165,Electronics,Mobile Phone,Non_Essential,4,60,No,8,20,3,0,8,39,NORMAL,"category-based priority, urgent deadline"
+PKG_0166,Gadgets,Smart Watch,Non_Essential,12,5,Yes,8,14,10,4,6,42,NORMAL,festival demand
+PKG_0167,Household,Detergent,Important,36,20,No,18,8,6,0,4,36,NORMAL,category-based priority
+PKG_0168,Documents,Passport,Life_Critical,72,60,No,45,2,3,0,4,54,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0169,Medical,Oxygen Mask,Life_Critical,4,5,No,45,20,10,0,0,75,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0170,Gifts,Flowers,Important,12,20,No,18,14,6,0,15,53,MEDIUM_PRIORITY,category-based priority
+PKG_0171,Groceries,Baby Food,Essential,36,60,Yes,30,8,3,12,12,65,HIGH_PRIORITY,"essential item, festival demand"
+PKG_0172,Electronics,Television,Non_Essential,72,5,No,8,2,10,0,8,28,NORMAL,category-based priority
+PKG_0173,Gadgets,Bluetooth Speaker,Non_Essential,4,20,No,8,20,6,0,6,40,NORMAL,"category-based priority, urgent deadline"
+PKG_0174,Household,Bucket,Important,12,60,No,18,14,3,0,4,39,NORMAL,category-based priority
+PKG_0175,Documents,Passport,Life_Critical,36,5,No,45,8,10,0,4,67,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0176,Medical,Bandage,Life_Critical,72,20,No,45,2,6,0,0,53,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0177,Gifts,Perfume,Important,4,60,No,18,20,3,0,15,56,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0178,Groceries,Rice,Essential,12,5,No,30,14,10,0,12,66,HIGH_PRIORITY,"essential item, category-based priority"
+PKG_0179,Electronics,Laptop,Non_Essential,36,20,No,8,8,6,0,8,30,NORMAL,category-based priority
+PKG_0180,Gadgets,Earbuds,Non_Essential,72,60,No,8,2,3,0,6,19,NORMAL,category-based priority
+PKG_0181,Household,Toothpaste,Important,4,5,Yes,18,20,10,2,4,54,MEDIUM_PRIORITY,"festival demand, urgent deadline"
+PKG_0182,Documents,Passport,Life_Critical,12,20,No,45,14,6,0,4,69,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0183,Medical,Ventilator,Life_Critical,36,60,No,45,8,3,0,0,56,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0184,Gifts,Crackers,Important,72,5,No,18,2,10,0,15,45,MEDIUM_PRIORITY,category-based priority
+PKG_0185,Groceries,Milk,Essential,4,20,No,30,20,6,0,12,68,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0186,Electronics,Mobile Phone,Non_Essential,12,60,Yes,8,14,3,6,8,39,NORMAL,festival demand
+PKG_0187,Gadgets,Smart Watch,Non_Essential,36,5,No,8,8,10,0,6,32,NORMAL,category-based priority
+PKG_0188,Household,Detergent,Important,72,20,No,18,2,6,0,4,30,NORMAL,category-based priority
+PKG_0189,Documents,Passport,Life_Critical,4,60,No,45,20,3,0,4,72,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0190,Medical,Insulin,Life_Critical,12,5,No,45,14,10,0,0,69,HIGH_PRIORITY,"medical delivery, life-critical item"
+PKG_0191,Gifts,Flowers,Important,36,20,Yes,18,8,6,18,15,65,HIGH_PRIORITY,festival demand
+PKG_0192,Groceries,Baby Food,Essential,72,60,No,30,2,3,0,12,47,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0193,Electronics,Television,Non_Essential,4,5,No,8,20,10,0,8,46,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0194,Gadgets,Bluetooth Speaker,Non_Essential,12,20,No,8,14,6,0,6,34,NORMAL,category-based priority
+PKG_0195,Household,Bucket,Important,36,60,No,18,8,3,0,4,33,NORMAL,category-based priority
+PKG_0196,Documents,Passport,Life_Critical,72,5,Yes,45,2,10,2,4,63,MEDIUM_PRIORITY,"life-critical item, festival demand, important document"
+PKG_0197,Medical,Oxygen Mask,Life_Critical,4,20,No,45,20,6,0,0,71,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0198,Gifts,Perfume,Important,12,60,No,18,14,3,0,15,50,MEDIUM_PRIORITY,category-based priority
+PKG_0199,Groceries,Rice,Essential,36,5,No,30,8,10,0,12,60,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0200,Electronics,Laptop,Non_Essential,72,20,No,8,2,6,0,8,24,NORMAL,category-based priority
+PKG_0201,Gadgets,Earbuds,Non_Essential,4,60,Yes,8,20,3,4,6,41,NORMAL,"festival demand, urgent deadline"
+PKG_0202,Household,Toothpaste,Important,12,5,No,18,14,10,0,4,46,MEDIUM_PRIORITY,category-based priority
+PKG_0203,Documents,Passport,Life_Critical,36,20,No,45,8,6,0,4,63,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0204,Medical,Bandage,Life_Critical,72,60,No,45,2,3,0,0,50,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0205,Gifts,Crackers,Important,4,5,No,18,20,10,0,15,63,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0206,Groceries,Milk,Essential,12,20,Yes,30,14,6,12,12,74,HIGH_PRIORITY,"essential item, festival demand"
+PKG_0207,Electronics,Mobile Phone,Non_Essential,36,60,No,8,8,3,0,8,27,NORMAL,category-based priority
+PKG_0208,Gadgets,Smart Watch,Non_Essential,72,5,No,8,2,10,0,6,26,NORMAL,category-based priority
+PKG_0209,Household,Detergent,Important,4,20,No,18,20,6,0,4,48,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0210,Documents,Passport,Life_Critical,12,60,No,45,14,3,0,4,66,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0211,Medical,Ventilator,Life_Critical,36,5,No,45,8,10,0,0,63,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0212,Gifts,Flowers,Important,72,20,No,18,2,6,0,15,41,NORMAL,category-based priority
+PKG_0213,Groceries,Baby Food,Essential,4,60,No,30,20,3,0,12,65,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0214,Electronics,Television,Non_Essential,12,5,No,8,14,10,0,8,40,NORMAL,category-based priority
+PKG_0215,Gadgets,Bluetooth Speaker,Non_Essential,36,20,No,8,8,6,0,6,28,NORMAL,category-based priority
+PKG_0216,Household,Bucket,Important,72,60,Yes,18,2,3,2,4,29,NORMAL,festival demand
+PKG_0217,Documents,Passport,Life_Critical,4,5,No,45,20,10,0,4,79,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0218,Medical,Insulin,Life_Critical,12,20,No,45,14,6,0,0,65,HIGH_PRIORITY,"medical delivery, life-critical item"
+PKG_0219,Gifts,Perfume,Important,36,60,No,18,8,3,0,15,44,NORMAL,category-based priority
+PKG_0220,Groceries,Rice,Essential,72,5,No,30,2,10,0,12,54,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0221,Electronics,Laptop,Non_Essential,4,20,Yes,8,20,6,6,8,48,MEDIUM_PRIORITY,"festival demand, urgent deadline"
+PKG_0222,Gadgets,Earbuds,Non_Essential,12,60,No,8,14,3,0,6,31,NORMAL,category-based priority
+PKG_0223,Household,Toothpaste,Important,36,5,No,18,8,10,0,4,40,NORMAL,category-based priority
+PKG_0224,Documents,Passport,Life_Critical,72,20,No,45,2,6,0,4,57,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0225,Medical,Oxygen Mask,Life_Critical,4,60,No,45,20,3,0,0,68,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0226,Gifts,Crackers,Important,12,5,Yes,18,14,10,18,15,75,HIGH_PRIORITY,festival demand
+PKG_0227,Groceries,Milk,Essential,36,20,No,30,8,6,0,12,56,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0228,Electronics,Mobile Phone,Non_Essential,72,60,No,8,2,3,0,8,21,NORMAL,category-based priority
+PKG_0229,Gadgets,Smart Watch,Non_Essential,4,5,No,8,20,10,0,6,44,NORMAL,"category-based priority, urgent deadline"
+PKG_0230,Household,Detergent,Important,12,20,No,18,14,6,0,4,42,NORMAL,category-based priority
+PKG_0231,Documents,Passport,Life_Critical,36,60,Yes,45,8,3,2,4,62,MEDIUM_PRIORITY,"life-critical item, festival demand, important document"
+PKG_0232,Medical,Bandage,Life_Critical,72,5,No,45,2,10,0,0,57,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0233,Gifts,Flowers,Important,4,20,No,18,20,6,0,15,59,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0234,Groceries,Baby Food,Essential,12,60,No,30,14,3,0,12,59,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0235,Electronics,Television,Non_Essential,36,5,No,8,8,10,0,8,34,NORMAL,category-based priority
+PKG_0236,Gadgets,Bluetooth Speaker,Non_Essential,72,20,Yes,8,2,6,4,6,26,NORMAL,festival demand
+PKG_0237,Household,Bucket,Important,4,60,No,18,20,3,0,4,45,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0238,Documents,Passport,Life_Critical,12,5,No,45,14,10,0,4,73,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0239,Medical,Ventilator,Life_Critical,36,20,No,45,8,6,0,0,59,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0240,Gifts,Perfume,Important,72,60,No,18,2,3,0,15,38,NORMAL,category-based priority
+PKG_0241,Groceries,Rice,Essential,4,5,Yes,30,20,10,12,12,84,HIGH_PRIORITY,"essential item, festival demand, urgent deadline"
+PKG_0242,Electronics,Laptop,Non_Essential,12,20,No,8,14,6,0,8,36,NORMAL,category-based priority
+PKG_0243,Gadgets,Earbuds,Non_Essential,36,60,No,8,8,3,0,6,25,NORMAL,category-based priority
+PKG_0244,Household,Toothpaste,Important,72,5,No,18,2,10,0,4,34,NORMAL,category-based priority
+PKG_0245,Documents,Passport,Life_Critical,4,20,No,45,20,6,0,4,75,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0246,Medical,Insulin,Life_Critical,12,60,No,45,14,3,0,0,62,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0247,Gifts,Crackers,Important,36,5,No,18,8,10,0,15,51,MEDIUM_PRIORITY,category-based priority
+PKG_0248,Groceries,Milk,Essential,72,20,No,30,2,6,0,12,50,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0249,Electronics,Mobile Phone,Non_Essential,4,60,No,8,20,3,0,8,39,NORMAL,"category-based priority, urgent deadline"
+PKG_0250,Gadgets,Smart Watch,Non_Essential,12,5,No,8,14,10,0,6,38,NORMAL,category-based priority
+PKG_0251,Household,Detergent,Important,36,20,Yes,18,8,6,2,4,38,NORMAL,festival demand
+PKG_0252,Documents,Passport,Life_Critical,72,60,No,45,2,3,0,4,54,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0253,Medical,Oxygen Mask,Life_Critical,4,5,No,45,20,10,0,0,75,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0254,Gifts,Flowers,Important,12,20,No,18,14,6,0,15,53,MEDIUM_PRIORITY,category-based priority
+PKG_0255,Groceries,Baby Food,Essential,36,60,No,30,8,3,0,12,53,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0256,Electronics,Television,Non_Essential,72,5,Yes,8,2,10,6,8,34,NORMAL,festival demand
+PKG_0257,Gadgets,Bluetooth Speaker,Non_Essential,4,20,No,8,20,6,0,6,40,NORMAL,"category-based priority, urgent deadline"
+PKG_0258,Household,Bucket,Important,12,60,No,18,14,3,0,4,39,NORMAL,category-based priority
+PKG_0259,Documents,Passport,Life_Critical,36,5,No,45,8,10,0,4,67,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0260,Medical,Bandage,Life_Critical,72,20,No,45,2,6,0,0,53,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0261,Gifts,Perfume,Important,4,60,Yes,18,20,3,18,15,74,HIGH_PRIORITY,"festival demand, urgent deadline"
+PKG_0262,Groceries,Rice,Essential,12,5,No,30,14,10,0,12,66,HIGH_PRIORITY,"essential item, category-based priority"
+PKG_0263,Electronics,Laptop,Non_Essential,36,20,No,8,8,6,0,8,30,NORMAL,category-based priority
+PKG_0264,Gadgets,Earbuds,Non_Essential,72,60,No,8,2,3,0,6,19,NORMAL,category-based priority
+PKG_0265,Household,Toothpaste,Important,4,5,No,18,20,10,0,4,52,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0266,Documents,Passport,Life_Critical,12,20,Yes,45,14,6,2,4,71,HIGH_PRIORITY,"life-critical item, festival demand, important document"
+PKG_0267,Medical,Ventilator,Life_Critical,36,60,No,45,8,3,0,0,56,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0268,Gifts,Crackers,Important,72,5,No,18,2,10,0,15,45,MEDIUM_PRIORITY,category-based priority
+PKG_0269,Groceries,Milk,Essential,4,20,No,30,20,6,0,12,68,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0270,Electronics,Mobile Phone,Non_Essential,12,60,No,8,14,3,0,8,33,NORMAL,category-based priority
+PKG_0271,Gadgets,Smart Watch,Non_Essential,36,5,Yes,8,8,10,4,6,36,NORMAL,festival demand
+PKG_0272,Household,Detergent,Important,72,20,No,18,2,6,0,4,30,NORMAL,category-based priority
+PKG_0273,Documents,Passport,Life_Critical,4,60,No,45,20,3,0,4,72,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0274,Medical,Insulin,Life_Critical,12,5,No,45,14,10,0,0,69,HIGH_PRIORITY,"medical delivery, life-critical item"
+PKG_0275,Gifts,Flowers,Important,36,20,No,18,8,6,0,15,47,MEDIUM_PRIORITY,category-based priority
+PKG_0276,Groceries,Baby Food,Essential,72,60,Yes,30,2,3,12,12,59,MEDIUM_PRIORITY,"essential item, festival demand"
+PKG_0277,Electronics,Television,Non_Essential,4,5,No,8,20,10,0,8,46,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0278,Gadgets,Bluetooth Speaker,Non_Essential,12,20,No,8,14,6,0,6,34,NORMAL,category-based priority
+PKG_0279,Household,Bucket,Important,36,60,No,18,8,3,0,4,33,NORMAL,category-based priority
+PKG_0280,Documents,Passport,Life_Critical,72,5,No,45,2,10,0,4,61,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0281,Medical,Oxygen Mask,Life_Critical,4,20,No,45,20,6,0,0,71,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0282,Gifts,Perfume,Important,12,60,No,18,14,3,0,15,50,MEDIUM_PRIORITY,category-based priority
+PKG_0283,Groceries,Rice,Essential,36,5,No,30,8,10,0,12,60,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0284,Electronics,Laptop,Non_Essential,72,20,No,8,2,6,0,8,24,NORMAL,category-based priority
+PKG_0285,Gadgets,Earbuds,Non_Essential,4,60,No,8,20,3,0,6,37,NORMAL,"category-based priority, urgent deadline"
+PKG_0286,Household,Toothpaste,Important,12,5,Yes,18,14,10,2,4,48,MEDIUM_PRIORITY,festival demand
+PKG_0287,Documents,Passport,Life_Critical,36,20,No,45,8,6,0,4,63,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0288,Medical,Bandage,Life_Critical,72,60,No,45,2,3,0,0,50,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0289,Gifts,Crackers,Important,4,5,No,18,20,10,0,15,63,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0290,Groceries,Milk,Essential,12,20,No,30,14,6,0,12,62,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0291,Electronics,Mobile Phone,Non_Essential,36,60,Yes,8,8,3,6,8,33,NORMAL,festival demand
+PKG_0292,Gadgets,Smart Watch,Non_Essential,72,5,No,8,2,10,0,6,26,NORMAL,category-based priority
+PKG_0293,Household,Detergent,Important,4,20,No,18,20,6,0,4,48,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0294,Documents,Passport,Life_Critical,12,60,No,45,14,3,0,4,66,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0295,Medical,Ventilator,Life_Critical,36,5,No,45,8,10,0,0,63,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0296,Gifts,Flowers,Important,72,20,Yes,18,2,6,18,15,59,MEDIUM_PRIORITY,festival demand
+PKG_0297,Groceries,Baby Food,Essential,4,60,No,30,20,3,0,12,65,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0298,Electronics,Television,Non_Essential,12,5,No,8,14,10,0,8,40,NORMAL,category-based priority
+PKG_0299,Gadgets,Bluetooth Speaker,Non_Essential,36,20,No,8,8,6,0,6,28,NORMAL,category-based priority
+PKG_0300,Household,Bucket,Important,72,60,No,18,2,3,0,4,27,NORMAL,category-based priority
+PKG_0301,Documents,Passport,Life_Critical,4,5,Yes,45,20,10,2,4,81,HIGH_PRIORITY,"life-critical item, festival demand, urgent deadline, important document"
+PKG_0302,Medical,Insulin,Life_Critical,12,20,No,45,14,6,0,0,65,HIGH_PRIORITY,"medical delivery, life-critical item"
+PKG_0303,Gifts,Perfume,Important,36,60,No,18,8,3,0,15,44,NORMAL,category-based priority
+PKG_0304,Groceries,Rice,Essential,72,5,No,30,2,10,0,12,54,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0305,Electronics,Laptop,Non_Essential,4,20,No,8,20,6,0,8,42,NORMAL,"category-based priority, urgent deadline"
+PKG_0306,Gadgets,Earbuds,Non_Essential,12,60,Yes,8,14,3,4,6,35,NORMAL,festival demand
+PKG_0307,Household,Toothpaste,Important,36,5,No,18,8,10,0,4,40,NORMAL,category-based priority
+PKG_0308,Documents,Passport,Life_Critical,72,20,No,45,2,6,0,4,57,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0309,Medical,Oxygen Mask,Life_Critical,4,60,No,45,20,3,0,0,68,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0310,Gifts,Crackers,Important,12,5,No,18,14,10,0,15,57,MEDIUM_PRIORITY,category-based priority
+PKG_0311,Groceries,Milk,Essential,36,20,Yes,30,8,6,12,12,68,HIGH_PRIORITY,"essential item, festival demand"
+PKG_0312,Electronics,Mobile Phone,Non_Essential,72,60,No,8,2,3,0,8,21,NORMAL,category-based priority
+PKG_0313,Gadgets,Smart Watch,Non_Essential,4,5,No,8,20,10,0,6,44,NORMAL,"category-based priority, urgent deadline"
+PKG_0314,Household,Detergent,Important,12,20,No,18,14,6,0,4,42,NORMAL,category-based priority
+PKG_0315,Documents,Passport,Life_Critical,36,60,No,45,8,3,0,4,60,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0316,Medical,Bandage,Life_Critical,72,5,No,45,2,10,0,0,57,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0317,Gifts,Flowers,Important,4,20,No,18,20,6,0,15,59,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0318,Groceries,Baby Food,Essential,12,60,No,30,14,3,0,12,59,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0319,Electronics,Television,Non_Essential,36,5,No,8,8,10,0,8,34,NORMAL,category-based priority
+PKG_0320,Gadgets,Bluetooth Speaker,Non_Essential,72,20,No,8,2,6,0,6,22,NORMAL,category-based priority
+PKG_0321,Household,Bucket,Important,4,60,Yes,18,20,3,2,4,47,MEDIUM_PRIORITY,"festival demand, urgent deadline"
+PKG_0322,Documents,Passport,Life_Critical,12,5,No,45,14,10,0,4,73,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0323,Medical,Ventilator,Life_Critical,36,20,No,45,8,6,0,0,59,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0324,Gifts,Perfume,Important,72,60,No,18,2,3,0,15,38,NORMAL,category-based priority
+PKG_0325,Groceries,Rice,Essential,4,5,No,30,20,10,0,12,72,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0326,Electronics,Laptop,Non_Essential,12,20,Yes,8,14,6,6,8,42,NORMAL,festival demand
+PKG_0327,Gadgets,Earbuds,Non_Essential,36,60,No,8,8,3,0,6,25,NORMAL,category-based priority
+PKG_0328,Household,Toothpaste,Important,72,5,No,18,2,10,0,4,34,NORMAL,category-based priority
+PKG_0329,Documents,Passport,Life_Critical,4,20,No,45,20,6,0,4,75,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0330,Medical,Insulin,Life_Critical,12,60,No,45,14,3,0,0,62,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0331,Gifts,Crackers,Important,36,5,Yes,18,8,10,18,15,69,HIGH_PRIORITY,festival demand
+PKG_0332,Groceries,Milk,Essential,72,20,No,30,2,6,0,12,50,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0333,Electronics,Mobile Phone,Non_Essential,4,60,No,8,20,3,0,8,39,NORMAL,"category-based priority, urgent deadline"
+PKG_0334,Gadgets,Smart Watch,Non_Essential,12,5,No,8,14,10,0,6,38,NORMAL,category-based priority
+PKG_0335,Household,Detergent,Important,36,20,No,18,8,6,0,4,36,NORMAL,category-based priority
+PKG_0336,Documents,Passport,Life_Critical,72,60,Yes,45,2,3,2,4,56,MEDIUM_PRIORITY,"life-critical item, festival demand, important document"
+PKG_0337,Medical,Oxygen Mask,Life_Critical,4,5,No,45,20,10,0,0,75,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0338,Gifts,Flowers,Important,12,20,No,18,14,6,0,15,53,MEDIUM_PRIORITY,category-based priority
+PKG_0339,Groceries,Baby Food,Essential,36,60,No,30,8,3,0,12,53,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0340,Electronics,Television,Non_Essential,72,5,No,8,2,10,0,8,28,NORMAL,category-based priority
+PKG_0341,Gadgets,Bluetooth Speaker,Non_Essential,4,20,Yes,8,20,6,4,6,44,NORMAL,"festival demand, urgent deadline"
+PKG_0342,Household,Bucket,Important,12,60,No,18,14,3,0,4,39,NORMAL,category-based priority
+PKG_0343,Documents,Passport,Life_Critical,36,5,No,45,8,10,0,4,67,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0344,Medical,Bandage,Life_Critical,72,20,No,45,2,6,0,0,53,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0345,Gifts,Perfume,Important,4,60,No,18,20,3,0,15,56,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0346,Groceries,Rice,Essential,12,5,Yes,30,14,10,12,12,78,HIGH_PRIORITY,"essential item, festival demand"
+PKG_0347,Electronics,Laptop,Non_Essential,36,20,No,8,8,6,0,8,30,NORMAL,category-based priority
+PKG_0348,Gadgets,Earbuds,Non_Essential,72,60,No,8,2,3,0,6,19,NORMAL,category-based priority
+PKG_0349,Household,Toothpaste,Important,4,5,No,18,20,10,0,4,52,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0350,Documents,Passport,Life_Critical,12,20,No,45,14,6,0,4,69,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0351,Medical,Ventilator,Life_Critical,36,60,No,45,8,3,0,0,56,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0352,Gifts,Crackers,Important,72,5,No,18,2,10,0,15,45,MEDIUM_PRIORITY,category-based priority
+PKG_0353,Groceries,Milk,Essential,4,20,No,30,20,6,0,12,68,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0354,Electronics,Mobile Phone,Non_Essential,12,60,No,8,14,3,0,8,33,NORMAL,category-based priority
+PKG_0355,Gadgets,Smart Watch,Non_Essential,36,5,No,8,8,10,0,6,32,NORMAL,category-based priority
+PKG_0356,Household,Detergent,Important,72,20,Yes,18,2,6,2,4,32,NORMAL,festival demand
+PKG_0357,Documents,Passport,Life_Critical,4,60,No,45,20,3,0,4,72,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0358,Medical,Insulin,Life_Critical,12,5,No,45,14,10,0,0,69,HIGH_PRIORITY,"medical delivery, life-critical item"
+PKG_0359,Gifts,Flowers,Important,36,20,No,18,8,6,0,15,47,MEDIUM_PRIORITY,category-based priority
+PKG_0360,Groceries,Baby Food,Essential,72,60,No,30,2,3,0,12,47,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0361,Electronics,Television,Non_Essential,4,5,Yes,8,20,10,6,8,52,MEDIUM_PRIORITY,"festival demand, urgent deadline"
+PKG_0362,Gadgets,Bluetooth Speaker,Non_Essential,12,20,No,8,14,6,0,6,34,NORMAL,category-based priority
+PKG_0363,Household,Bucket,Important,36,60,No,18,8,3,0,4,33,NORMAL,category-based priority
+PKG_0364,Documents,Passport,Life_Critical,72,5,No,45,2,10,0,4,61,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0365,Medical,Oxygen Mask,Life_Critical,4,20,No,45,20,6,0,0,71,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0366,Gifts,Perfume,Important,12,60,Yes,18,14,3,18,15,68,HIGH_PRIORITY,festival demand
+PKG_0367,Groceries,Rice,Essential,36,5,No,30,8,10,0,12,60,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0368,Electronics,Laptop,Non_Essential,72,20,No,8,2,6,0,8,24,NORMAL,category-based priority
+PKG_0369,Gadgets,Earbuds,Non_Essential,4,60,No,8,20,3,0,6,37,NORMAL,"category-based priority, urgent deadline"
+PKG_0370,Household,Toothpaste,Important,12,5,No,18,14,10,0,4,46,MEDIUM_PRIORITY,category-based priority
+PKG_0371,Documents,Passport,Life_Critical,36,20,Yes,45,8,6,2,4,65,HIGH_PRIORITY,"life-critical item, festival demand, important document"
+PKG_0372,Medical,Bandage,Life_Critical,72,60,No,45,2,3,0,0,50,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0373,Gifts,Crackers,Important,4,5,No,18,20,10,0,15,63,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0374,Groceries,Milk,Essential,12,20,No,30,14,6,0,12,62,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0375,Electronics,Mobile Phone,Non_Essential,36,60,No,8,8,3,0,8,27,NORMAL,category-based priority
+PKG_0376,Gadgets,Smart Watch,Non_Essential,72,5,Yes,8,2,10,4,6,30,NORMAL,festival demand
+PKG_0377,Household,Detergent,Important,4,20,No,18,20,6,0,4,48,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0378,Documents,Passport,Life_Critical,12,60,No,45,14,3,0,4,66,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0379,Medical,Ventilator,Life_Critical,36,5,No,45,8,10,0,0,63,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0380,Gifts,Flowers,Important,72,20,No,18,2,6,0,15,41,NORMAL,category-based priority
+PKG_0381,Groceries,Baby Food,Essential,4,60,Yes,30,20,3,12,12,77,HIGH_PRIORITY,"essential item, festival demand, urgent deadline"
+PKG_0382,Electronics,Television,Non_Essential,12,5,No,8,14,10,0,8,40,NORMAL,category-based priority
+PKG_0383,Gadgets,Bluetooth Speaker,Non_Essential,36,20,No,8,8,6,0,6,28,NORMAL,category-based priority
+PKG_0384,Household,Bucket,Important,72,60,No,18,2,3,0,4,27,NORMAL,category-based priority
+PKG_0385,Documents,Passport,Life_Critical,4,5,No,45,20,10,0,4,79,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0386,Medical,Insulin,Life_Critical,12,20,No,45,14,6,0,0,65,HIGH_PRIORITY,"medical delivery, life-critical item"
+PKG_0387,Gifts,Perfume,Important,36,60,No,18,8,3,0,15,44,NORMAL,category-based priority
+PKG_0388,Groceries,Rice,Essential,72,5,No,30,2,10,0,12,54,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0389,Electronics,Laptop,Non_Essential,4,20,No,8,20,6,0,8,42,NORMAL,"category-based priority, urgent deadline"
+PKG_0390,Gadgets,Earbuds,Non_Essential,12,60,No,8,14,3,0,6,31,NORMAL,category-based priority
+PKG_0391,Household,Toothpaste,Important,36,5,Yes,18,8,10,2,4,42,NORMAL,festival demand
+PKG_0392,Documents,Passport,Life_Critical,72,20,No,45,2,6,0,4,57,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0393,Medical,Oxygen Mask,Life_Critical,4,60,No,45,20,3,0,0,68,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0394,Gifts,Crackers,Important,12,5,No,18,14,10,0,15,57,MEDIUM_PRIORITY,category-based priority
+PKG_0395,Groceries,Milk,Essential,36,20,No,30,8,6,0,12,56,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0396,Electronics,Mobile Phone,Non_Essential,72,60,Yes,8,2,3,6,8,27,NORMAL,festival demand
+PKG_0397,Gadgets,Smart Watch,Non_Essential,4,5,No,8,20,10,0,6,44,NORMAL,"category-based priority, urgent deadline"
+PKG_0398,Household,Detergent,Important,12,20,No,18,14,6,0,4,42,NORMAL,category-based priority
+PKG_0399,Documents,Passport,Life_Critical,36,60,No,45,8,3,0,4,60,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0400,Medical,Bandage,Life_Critical,72,5,No,45,2,10,0,0,57,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0401,Gifts,Flowers,Important,4,20,Yes,18,20,6,18,15,77,HIGH_PRIORITY,"festival demand, urgent deadline"
+PKG_0402,Groceries,Baby Food,Essential,12,60,No,30,14,3,0,12,59,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0403,Electronics,Television,Non_Essential,36,5,No,8,8,10,0,8,34,NORMAL,category-based priority
+PKG_0404,Gadgets,Bluetooth Speaker,Non_Essential,72,20,No,8,2,6,0,6,22,NORMAL,category-based priority
+PKG_0405,Household,Bucket,Important,4,60,No,18,20,3,0,4,45,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0406,Documents,Passport,Life_Critical,12,5,Yes,45,14,10,2,4,75,HIGH_PRIORITY,"life-critical item, festival demand, important document"
+PKG_0407,Medical,Ventilator,Life_Critical,36,20,No,45,8,6,0,0,59,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0408,Gifts,Perfume,Important,72,60,No,18,2,3,0,15,38,NORMAL,category-based priority
+PKG_0409,Groceries,Rice,Essential,4,5,No,30,20,10,0,12,72,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0410,Electronics,Laptop,Non_Essential,12,20,No,8,14,6,0,8,36,NORMAL,category-based priority
+PKG_0411,Gadgets,Earbuds,Non_Essential,36,60,Yes,8,8,3,4,6,29,NORMAL,festival demand
+PKG_0412,Household,Toothpaste,Important,72,5,No,18,2,10,0,4,34,NORMAL,category-based priority
+PKG_0413,Documents,Passport,Life_Critical,4,20,No,45,20,6,0,4,75,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0414,Medical,Insulin,Life_Critical,12,60,No,45,14,3,0,0,62,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0415,Gifts,Crackers,Important,36,5,No,18,8,10,0,15,51,MEDIUM_PRIORITY,category-based priority
+PKG_0416,Groceries,Milk,Essential,72,20,Yes,30,2,6,12,12,62,MEDIUM_PRIORITY,"essential item, festival demand"
+PKG_0417,Electronics,Mobile Phone,Non_Essential,4,60,No,8,20,3,0,8,39,NORMAL,"category-based priority, urgent deadline"
+PKG_0418,Gadgets,Smart Watch,Non_Essential,12,5,No,8,14,10,0,6,38,NORMAL,category-based priority
+PKG_0419,Household,Detergent,Important,36,20,No,18,8,6,0,4,36,NORMAL,category-based priority
+PKG_0420,Documents,Passport,Life_Critical,72,60,No,45,2,3,0,4,54,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0421,Medical,Oxygen Mask,Life_Critical,4,5,No,45,20,10,0,0,75,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0422,Gifts,Flowers,Important,12,20,No,18,14,6,0,15,53,MEDIUM_PRIORITY,category-based priority
+PKG_0423,Groceries,Baby Food,Essential,36,60,No,30,8,3,0,12,53,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0424,Electronics,Television,Non_Essential,72,5,No,8,2,10,0,8,28,NORMAL,category-based priority
+PKG_0425,Gadgets,Bluetooth Speaker,Non_Essential,4,20,No,8,20,6,0,6,40,NORMAL,"category-based priority, urgent deadline"
+PKG_0426,Household,Bucket,Important,12,60,Yes,18,14,3,2,4,41,NORMAL,festival demand
+PKG_0427,Documents,Passport,Life_Critical,36,5,No,45,8,10,0,4,67,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0428,Medical,Bandage,Life_Critical,72,20,No,45,2,6,0,0,53,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0429,Gifts,Perfume,Important,4,60,No,18,20,3,0,15,56,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0430,Groceries,Rice,Essential,12,5,No,30,14,10,0,12,66,HIGH_PRIORITY,"essential item, category-based priority"
+PKG_0431,Electronics,Laptop,Non_Essential,36,20,Yes,8,8,6,6,8,36,NORMAL,festival demand
+PKG_0432,Gadgets,Earbuds,Non_Essential,72,60,No,8,2,3,0,6,19,NORMAL,category-based priority
+PKG_0433,Household,Toothpaste,Important,4,5,No,18,20,10,0,4,52,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0434,Documents,Passport,Life_Critical,12,20,No,45,14,6,0,4,69,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0435,Medical,Ventilator,Life_Critical,36,60,No,45,8,3,0,0,56,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0436,Gifts,Crackers,Important,72,5,Yes,18,2,10,18,15,63,MEDIUM_PRIORITY,festival demand
+PKG_0437,Groceries,Milk,Essential,4,20,No,30,20,6,0,12,68,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0438,Electronics,Mobile Phone,Non_Essential,12,60,No,8,14,3,0,8,33,NORMAL,category-based priority
+PKG_0439,Gadgets,Smart Watch,Non_Essential,36,5,No,8,8,10,0,6,32,NORMAL,category-based priority
+PKG_0440,Household,Detergent,Important,72,20,No,18,2,6,0,4,30,NORMAL,category-based priority
+PKG_0441,Documents,Passport,Life_Critical,4,60,Yes,45,20,3,2,4,74,HIGH_PRIORITY,"life-critical item, festival demand, urgent deadline, important document"
+PKG_0442,Medical,Insulin,Life_Critical,12,5,No,45,14,10,0,0,69,HIGH_PRIORITY,"medical delivery, life-critical item"
+PKG_0443,Gifts,Flowers,Important,36,20,No,18,8,6,0,15,47,MEDIUM_PRIORITY,category-based priority
+PKG_0444,Groceries,Baby Food,Essential,72,60,No,30,2,3,0,12,47,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0445,Electronics,Television,Non_Essential,4,5,No,8,20,10,0,8,46,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0446,Gadgets,Bluetooth Speaker,Non_Essential,12,20,Yes,8,14,6,4,6,38,NORMAL,festival demand
+PKG_0447,Household,Bucket,Important,36,60,No,18,8,3,0,4,33,NORMAL,category-based priority
+PKG_0448,Documents,Passport,Life_Critical,72,5,No,45,2,10,0,4,61,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0449,Medical,Oxygen Mask,Life_Critical,4,20,No,45,20,6,0,0,71,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0450,Gifts,Perfume,Important,12,60,No,18,14,3,0,15,50,MEDIUM_PRIORITY,category-based priority
+PKG_0451,Groceries,Rice,Essential,36,5,Yes,30,8,10,12,12,72,HIGH_PRIORITY,"essential item, festival demand"
+PKG_0452,Electronics,Laptop,Non_Essential,72,20,No,8,2,6,0,8,24,NORMAL,category-based priority
+PKG_0453,Gadgets,Earbuds,Non_Essential,4,60,No,8,20,3,0,6,37,NORMAL,"category-based priority, urgent deadline"
+PKG_0454,Household,Toothpaste,Important,12,5,No,18,14,10,0,4,46,MEDIUM_PRIORITY,category-based priority
+PKG_0455,Documents,Passport,Life_Critical,36,20,No,45,8,6,0,4,63,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0456,Medical,Bandage,Life_Critical,72,60,No,45,2,3,0,0,50,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0457,Gifts,Crackers,Important,4,5,No,18,20,10,0,15,63,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0458,Groceries,Milk,Essential,12,20,No,30,14,6,0,12,62,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0459,Electronics,Mobile Phone,Non_Essential,36,60,No,8,8,3,0,8,27,NORMAL,category-based priority
+PKG_0460,Gadgets,Smart Watch,Non_Essential,72,5,No,8,2,10,0,6,26,NORMAL,category-based priority
+PKG_0461,Household,Detergent,Important,4,20,Yes,18,20,6,2,4,50,MEDIUM_PRIORITY,"festival demand, urgent deadline"
+PKG_0462,Documents,Passport,Life_Critical,12,60,No,45,14,3,0,4,66,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0463,Medical,Ventilator,Life_Critical,36,5,No,45,8,10,0,0,63,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0464,Gifts,Flowers,Important,72,20,No,18,2,6,0,15,41,NORMAL,category-based priority
+PKG_0465,Groceries,Baby Food,Essential,4,60,No,30,20,3,0,12,65,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0466,Electronics,Television,Non_Essential,12,5,Yes,8,14,10,6,8,46,MEDIUM_PRIORITY,festival demand
+PKG_0467,Gadgets,Bluetooth Speaker,Non_Essential,36,20,No,8,8,6,0,6,28,NORMAL,category-based priority
+PKG_0468,Household,Bucket,Important,72,60,No,18,2,3,0,4,27,NORMAL,category-based priority
+PKG_0469,Documents,Passport,Life_Critical,4,5,No,45,20,10,0,4,79,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0470,Medical,Insulin,Life_Critical,12,20,No,45,14,6,0,0,65,HIGH_PRIORITY,"medical delivery, life-critical item"
+PKG_0471,Gifts,Perfume,Important,36,60,Yes,18,8,3,18,15,62,MEDIUM_PRIORITY,festival demand
+PKG_0472,Groceries,Rice,Essential,72,5,No,30,2,10,0,12,54,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0473,Electronics,Laptop,Non_Essential,4,20,No,8,20,6,0,8,42,NORMAL,"category-based priority, urgent deadline"
+PKG_0474,Gadgets,Earbuds,Non_Essential,12,60,No,8,14,3,0,6,31,NORMAL,category-based priority
+PKG_0475,Household,Toothpaste,Important,36,5,No,18,8,10,0,4,40,NORMAL,category-based priority
+PKG_0476,Documents,Passport,Life_Critical,72,20,Yes,45,2,6,2,4,59,MEDIUM_PRIORITY,"life-critical item, festival demand, important document"
+PKG_0477,Medical,Oxygen Mask,Life_Critical,4,60,No,45,20,3,0,0,68,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0478,Gifts,Crackers,Important,12,5,No,18,14,10,0,15,57,MEDIUM_PRIORITY,category-based priority
+PKG_0479,Groceries,Milk,Essential,36,20,No,30,8,6,0,12,56,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0480,Electronics,Mobile Phone,Non_Essential,72,60,No,8,2,3,0,8,21,NORMAL,category-based priority
+PKG_0481,Gadgets,Smart Watch,Non_Essential,4,5,Yes,8,20,10,4,6,48,MEDIUM_PRIORITY,"festival demand, urgent deadline"
+PKG_0482,Household,Detergent,Important,12,20,No,18,14,6,0,4,42,NORMAL,category-based priority
+PKG_0483,Documents,Passport,Life_Critical,36,60,No,45,8,3,0,4,60,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0484,Medical,Bandage,Life_Critical,72,5,No,45,2,10,0,0,57,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0485,Gifts,Flowers,Important,4,20,No,18,20,6,0,15,59,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0486,Groceries,Baby Food,Essential,12,60,Yes,30,14,3,12,12,71,HIGH_PRIORITY,"essential item, festival demand"
+PKG_0487,Electronics,Television,Non_Essential,36,5,No,8,8,10,0,8,34,NORMAL,category-based priority
+PKG_0488,Gadgets,Bluetooth Speaker,Non_Essential,72,20,No,8,2,6,0,6,22,NORMAL,category-based priority
+PKG_0489,Household,Bucket,Important,4,60,No,18,20,3,0,4,45,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0490,Documents,Passport,Life_Critical,12,5,No,45,14,10,0,4,73,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0491,Medical,Ventilator,Life_Critical,36,20,No,45,8,6,0,0,59,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0492,Gifts,Perfume,Important,72,60,No,18,2,3,0,15,38,NORMAL,category-based priority
+PKG_0493,Groceries,Rice,Essential,4,5,No,30,20,10,0,12,72,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0494,Electronics,Laptop,Non_Essential,12,20,No,8,14,6,0,8,36,NORMAL,category-based priority
+PKG_0495,Gadgets,Earbuds,Non_Essential,36,60,No,8,8,3,0,6,25,NORMAL,category-based priority
+PKG_0496,Household,Toothpaste,Important,72,5,Yes,18,2,10,2,4,36,NORMAL,festival demand
+PKG_0497,Documents,Passport,Life_Critical,4,20,No,45,20,6,0,4,75,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0498,Medical,Insulin,Life_Critical,12,60,No,45,14,3,0,0,62,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0499,Gifts,Crackers,Important,36,5,No,18,8,10,0,15,51,MEDIUM_PRIORITY,category-based priority
+PKG_0500,Groceries,Milk,Essential,72,20,No,30,2,6,0,12,50,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0501,Electronics,Mobile Phone,Non_Essential,4,60,Yes,8,20,3,6,8,45,MEDIUM_PRIORITY,"festival demand, urgent deadline"
+PKG_0502,Gadgets,Smart Watch,Non_Essential,12,5,No,8,14,10,0,6,38,NORMAL,category-based priority
+PKG_0503,Household,Detergent,Important,36,20,No,18,8,6,0,4,36,NORMAL,category-based priority
+PKG_0504,Documents,Passport,Life_Critical,72,60,No,45,2,3,0,4,54,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0505,Medical,Oxygen Mask,Life_Critical,4,5,No,45,20,10,0,0,75,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0506,Gifts,Flowers,Important,12,20,Yes,18,14,6,18,15,71,HIGH_PRIORITY,festival demand
+PKG_0507,Groceries,Baby Food,Essential,36,60,No,30,8,3,0,12,53,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0508,Electronics,Television,Non_Essential,72,5,No,8,2,10,0,8,28,NORMAL,category-based priority
+PKG_0509,Gadgets,Bluetooth Speaker,Non_Essential,4,20,No,8,20,6,0,6,40,NORMAL,"category-based priority, urgent deadline"
+PKG_0510,Household,Bucket,Important,12,60,No,18,14,3,0,4,39,NORMAL,category-based priority
+PKG_0511,Documents,Passport,Life_Critical,36,5,Yes,45,8,10,2,4,69,HIGH_PRIORITY,"life-critical item, festival demand, important document"
+PKG_0512,Medical,Bandage,Life_Critical,72,20,No,45,2,6,0,0,53,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0513,Gifts,Perfume,Important,4,60,No,18,20,3,0,15,56,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0514,Groceries,Rice,Essential,12,5,No,30,14,10,0,12,66,HIGH_PRIORITY,"essential item, category-based priority"
+PKG_0515,Electronics,Laptop,Non_Essential,36,20,No,8,8,6,0,8,30,NORMAL,category-based priority
+PKG_0516,Gadgets,Earbuds,Non_Essential,72,60,Yes,8,2,3,4,6,23,NORMAL,festival demand
+PKG_0517,Household,Toothpaste,Important,4,5,No,18,20,10,0,4,52,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0518,Documents,Passport,Life_Critical,12,20,No,45,14,6,0,4,69,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0519,Medical,Ventilator,Life_Critical,36,60,No,45,8,3,0,0,56,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0520,Gifts,Crackers,Important,72,5,No,18,2,10,0,15,45,MEDIUM_PRIORITY,category-based priority
+PKG_0521,Groceries,Milk,Essential,4,20,Yes,30,20,6,12,12,80,HIGH_PRIORITY,"essential item, festival demand, urgent deadline"
+PKG_0522,Electronics,Mobile Phone,Non_Essential,12,60,No,8,14,3,0,8,33,NORMAL,category-based priority
+PKG_0523,Gadgets,Smart Watch,Non_Essential,36,5,No,8,8,10,0,6,32,NORMAL,category-based priority
+PKG_0524,Household,Detergent,Important,72,20,No,18,2,6,0,4,30,NORMAL,category-based priority
+PKG_0525,Documents,Passport,Life_Critical,4,60,No,45,20,3,0,4,72,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0526,Medical,Insulin,Life_Critical,12,5,No,45,14,10,0,0,69,HIGH_PRIORITY,"medical delivery, life-critical item"
+PKG_0527,Gifts,Flowers,Important,36,20,No,18,8,6,0,15,47,MEDIUM_PRIORITY,category-based priority
+PKG_0528,Groceries,Baby Food,Essential,72,60,No,30,2,3,0,12,47,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0529,Electronics,Television,Non_Essential,4,5,No,8,20,10,0,8,46,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0530,Gadgets,Bluetooth Speaker,Non_Essential,12,20,No,8,14,6,0,6,34,NORMAL,category-based priority
+PKG_0531,Household,Bucket,Important,36,60,Yes,18,8,3,2,4,35,NORMAL,festival demand
+PKG_0532,Documents,Passport,Life_Critical,72,5,No,45,2,10,0,4,61,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0533,Medical,Oxygen Mask,Life_Critical,4,20,No,45,20,6,0,0,71,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0534,Gifts,Perfume,Important,12,60,No,18,14,3,0,15,50,MEDIUM_PRIORITY,category-based priority
+PKG_0535,Groceries,Rice,Essential,36,5,No,30,8,10,0,12,60,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0536,Electronics,Laptop,Non_Essential,72,20,Yes,8,2,6,6,8,30,NORMAL,festival demand
+PKG_0537,Gadgets,Earbuds,Non_Essential,4,60,No,8,20,3,0,6,37,NORMAL,"category-based priority, urgent deadline"
+PKG_0538,Household,Toothpaste,Important,12,5,No,18,14,10,0,4,46,MEDIUM_PRIORITY,category-based priority
+PKG_0539,Documents,Passport,Life_Critical,36,20,No,45,8,6,0,4,63,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0540,Medical,Bandage,Life_Critical,72,60,No,45,2,3,0,0,50,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0541,Gifts,Crackers,Important,4,5,Yes,18,20,10,18,15,81,HIGH_PRIORITY,"festival demand, urgent deadline"
+PKG_0542,Groceries,Milk,Essential,12,20,No,30,14,6,0,12,62,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0543,Electronics,Mobile Phone,Non_Essential,36,60,No,8,8,3,0,8,27,NORMAL,category-based priority
+PKG_0544,Gadgets,Smart Watch,Non_Essential,72,5,No,8,2,10,0,6,26,NORMAL,category-based priority
+PKG_0545,Household,Detergent,Important,4,20,No,18,20,6,0,4,48,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0546,Documents,Passport,Life_Critical,12,60,Yes,45,14,3,2,4,68,HIGH_PRIORITY,"life-critical item, festival demand, important document"
+PKG_0547,Medical,Ventilator,Life_Critical,36,5,No,45,8,10,0,0,63,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0548,Gifts,Flowers,Important,72,20,No,18,2,6,0,15,41,NORMAL,category-based priority
+PKG_0549,Groceries,Baby Food,Essential,4,60,No,30,20,3,0,12,65,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0550,Electronics,Television,Non_Essential,12,5,No,8,14,10,0,8,40,NORMAL,category-based priority
+PKG_0551,Gadgets,Bluetooth Speaker,Non_Essential,36,20,Yes,8,8,6,4,6,32,NORMAL,festival demand
+PKG_0552,Household,Bucket,Important,72,60,No,18,2,3,0,4,27,NORMAL,category-based priority
+PKG_0553,Documents,Passport,Life_Critical,4,5,No,45,20,10,0,4,79,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0554,Medical,Insulin,Life_Critical,12,20,No,45,14,6,0,0,65,HIGH_PRIORITY,"medical delivery, life-critical item"
+PKG_0555,Gifts,Perfume,Important,36,60,No,18,8,3,0,15,44,NORMAL,category-based priority
+PKG_0556,Groceries,Rice,Essential,72,5,Yes,30,2,10,12,12,66,HIGH_PRIORITY,"essential item, festival demand"
+PKG_0557,Electronics,Laptop,Non_Essential,4,20,No,8,20,6,0,8,42,NORMAL,"category-based priority, urgent deadline"
+PKG_0558,Gadgets,Earbuds,Non_Essential,12,60,No,8,14,3,0,6,31,NORMAL,category-based priority
+PKG_0559,Household,Toothpaste,Important,36,5,No,18,8,10,0,4,40,NORMAL,category-based priority
+PKG_0560,Documents,Passport,Life_Critical,72,20,No,45,2,6,0,4,57,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0561,Medical,Oxygen Mask,Life_Critical,4,60,No,45,20,3,0,0,68,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0562,Gifts,Crackers,Important,12,5,No,18,14,10,0,15,57,MEDIUM_PRIORITY,category-based priority
+PKG_0563,Groceries,Milk,Essential,36,20,No,30,8,6,0,12,56,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0564,Electronics,Mobile Phone,Non_Essential,72,60,No,8,2,3,0,8,21,NORMAL,category-based priority
+PKG_0565,Gadgets,Smart Watch,Non_Essential,4,5,No,8,20,10,0,6,44,NORMAL,"category-based priority, urgent deadline"
+PKG_0566,Household,Detergent,Important,12,20,Yes,18,14,6,2,4,44,NORMAL,festival demand
+PKG_0567,Documents,Passport,Life_Critical,36,60,No,45,8,3,0,4,60,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0568,Medical,Bandage,Life_Critical,72,5,No,45,2,10,0,0,57,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0569,Gifts,Flowers,Important,4,20,No,18,20,6,0,15,59,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0570,Groceries,Baby Food,Essential,12,60,No,30,14,3,0,12,59,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0571,Electronics,Television,Non_Essential,36,5,Yes,8,8,10,6,8,40,NORMAL,festival demand
+PKG_0572,Gadgets,Bluetooth Speaker,Non_Essential,72,20,No,8,2,6,0,6,22,NORMAL,category-based priority
+PKG_0573,Household,Bucket,Important,4,60,No,18,20,3,0,4,45,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0574,Documents,Passport,Life_Critical,12,5,No,45,14,10,0,4,73,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0575,Medical,Ventilator,Life_Critical,36,20,No,45,8,6,0,0,59,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0576,Gifts,Perfume,Important,72,60,Yes,18,2,3,18,15,56,MEDIUM_PRIORITY,festival demand
+PKG_0577,Groceries,Rice,Essential,4,5,No,30,20,10,0,12,72,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0578,Electronics,Laptop,Non_Essential,12,20,No,8,14,6,0,8,36,NORMAL,category-based priority
+PKG_0579,Gadgets,Earbuds,Non_Essential,36,60,No,8,8,3,0,6,25,NORMAL,category-based priority
+PKG_0580,Household,Toothpaste,Important,72,5,No,18,2,10,0,4,34,NORMAL,category-based priority
+PKG_0581,Documents,Passport,Life_Critical,4,20,Yes,45,20,6,2,4,77,HIGH_PRIORITY,"life-critical item, festival demand, urgent deadline, important document"
+PKG_0582,Medical,Insulin,Life_Critical,12,60,No,45,14,3,0,0,62,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0583,Gifts,Crackers,Important,36,5,No,18,8,10,0,15,51,MEDIUM_PRIORITY,category-based priority
+PKG_0584,Groceries,Milk,Essential,72,20,No,30,2,6,0,12,50,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0585,Electronics,Mobile Phone,Non_Essential,4,60,No,8,20,3,0,8,39,NORMAL,"category-based priority, urgent deadline"
+PKG_0586,Gadgets,Smart Watch,Non_Essential,12,5,Yes,8,14,10,4,6,42,NORMAL,festival demand
+PKG_0587,Household,Detergent,Important,36,20,No,18,8,6,0,4,36,NORMAL,category-based priority
+PKG_0588,Documents,Passport,Life_Critical,72,60,No,45,2,3,0,4,54,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0589,Medical,Oxygen Mask,Life_Critical,4,5,No,45,20,10,0,0,75,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0590,Gifts,Flowers,Important,12,20,No,18,14,6,0,15,53,MEDIUM_PRIORITY,category-based priority
+PKG_0591,Groceries,Baby Food,Essential,36,60,Yes,30,8,3,12,12,65,HIGH_PRIORITY,"essential item, festival demand"
+PKG_0592,Electronics,Television,Non_Essential,72,5,No,8,2,10,0,8,28,NORMAL,category-based priority
+PKG_0593,Gadgets,Bluetooth Speaker,Non_Essential,4,20,No,8,20,6,0,6,40,NORMAL,"category-based priority, urgent deadline"
+PKG_0594,Household,Bucket,Important,12,60,No,18,14,3,0,4,39,NORMAL,category-based priority
+PKG_0595,Documents,Passport,Life_Critical,36,5,No,45,8,10,0,4,67,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0596,Medical,Bandage,Life_Critical,72,20,No,45,2,6,0,0,53,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0597,Gifts,Perfume,Important,4,60,No,18,20,3,0,15,56,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0598,Groceries,Rice,Essential,12,5,No,30,14,10,0,12,66,HIGH_PRIORITY,"essential item, category-based priority"
+PKG_0599,Electronics,Laptop,Non_Essential,36,20,No,8,8,6,0,8,30,NORMAL,category-based priority
+PKG_0600,Gadgets,Earbuds,Non_Essential,72,60,No,8,2,3,0,6,19,NORMAL,category-based priority
+PKG_0601,Household,Toothpaste,Important,4,5,Yes,18,20,10,2,4,54,MEDIUM_PRIORITY,"festival demand, urgent deadline"
+PKG_0602,Documents,Passport,Life_Critical,12,20,No,45,14,6,0,4,69,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0603,Medical,Ventilator,Life_Critical,36,60,No,45,8,3,0,0,56,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0604,Gifts,Crackers,Important,72,5,No,18,2,10,0,15,45,MEDIUM_PRIORITY,category-based priority
+PKG_0605,Groceries,Milk,Essential,4,20,No,30,20,6,0,12,68,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0606,Electronics,Mobile Phone,Non_Essential,12,60,Yes,8,14,3,6,8,39,NORMAL,festival demand
+PKG_0607,Gadgets,Smart Watch,Non_Essential,36,5,No,8,8,10,0,6,32,NORMAL,category-based priority
+PKG_0608,Household,Detergent,Important,72,20,No,18,2,6,0,4,30,NORMAL,category-based priority
+PKG_0609,Documents,Passport,Life_Critical,4,60,No,45,20,3,0,4,72,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0610,Medical,Insulin,Life_Critical,12,5,No,45,14,10,0,0,69,HIGH_PRIORITY,"medical delivery, life-critical item"
+PKG_0611,Gifts,Flowers,Important,36,20,Yes,18,8,6,18,15,65,HIGH_PRIORITY,festival demand
+PKG_0612,Groceries,Baby Food,Essential,72,60,No,30,2,3,0,12,47,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0613,Electronics,Television,Non_Essential,4,5,No,8,20,10,0,8,46,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0614,Gadgets,Bluetooth Speaker,Non_Essential,12,20,No,8,14,6,0,6,34,NORMAL,category-based priority
+PKG_0615,Household,Bucket,Important,36,60,No,18,8,3,0,4,33,NORMAL,category-based priority
+PKG_0616,Documents,Passport,Life_Critical,72,5,Yes,45,2,10,2,4,63,MEDIUM_PRIORITY,"life-critical item, festival demand, important document"
+PKG_0617,Medical,Oxygen Mask,Life_Critical,4,20,No,45,20,6,0,0,71,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0618,Gifts,Perfume,Important,12,60,No,18,14,3,0,15,50,MEDIUM_PRIORITY,category-based priority
+PKG_0619,Groceries,Rice,Essential,36,5,No,30,8,10,0,12,60,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0620,Electronics,Laptop,Non_Essential,72,20,No,8,2,6,0,8,24,NORMAL,category-based priority
+PKG_0621,Gadgets,Earbuds,Non_Essential,4,60,Yes,8,20,3,4,6,41,NORMAL,"festival demand, urgent deadline"
+PKG_0622,Household,Toothpaste,Important,12,5,No,18,14,10,0,4,46,MEDIUM_PRIORITY,category-based priority
+PKG_0623,Documents,Passport,Life_Critical,36,20,No,45,8,6,0,4,63,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0624,Medical,Bandage,Life_Critical,72,60,No,45,2,3,0,0,50,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0625,Gifts,Crackers,Important,4,5,No,18,20,10,0,15,63,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0626,Groceries,Milk,Essential,12,20,Yes,30,14,6,12,12,74,HIGH_PRIORITY,"essential item, festival demand"
+PKG_0627,Electronics,Mobile Phone,Non_Essential,36,60,No,8,8,3,0,8,27,NORMAL,category-based priority
+PKG_0628,Gadgets,Smart Watch,Non_Essential,72,5,No,8,2,10,0,6,26,NORMAL,category-based priority
+PKG_0629,Household,Detergent,Important,4,20,No,18,20,6,0,4,48,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0630,Documents,Passport,Life_Critical,12,60,No,45,14,3,0,4,66,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0631,Medical,Ventilator,Life_Critical,36,5,No,45,8,10,0,0,63,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0632,Gifts,Flowers,Important,72,20,No,18,2,6,0,15,41,NORMAL,category-based priority
+PKG_0633,Groceries,Baby Food,Essential,4,60,No,30,20,3,0,12,65,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0634,Electronics,Television,Non_Essential,12,5,No,8,14,10,0,8,40,NORMAL,category-based priority
+PKG_0635,Gadgets,Bluetooth Speaker,Non_Essential,36,20,No,8,8,6,0,6,28,NORMAL,category-based priority
+PKG_0636,Household,Bucket,Important,72,60,Yes,18,2,3,2,4,29,NORMAL,festival demand
+PKG_0637,Documents,Passport,Life_Critical,4,5,No,45,20,10,0,4,79,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0638,Medical,Insulin,Life_Critical,12,20,No,45,14,6,0,0,65,HIGH_PRIORITY,"medical delivery, life-critical item"
+PKG_0639,Gifts,Perfume,Important,36,60,No,18,8,3,0,15,44,NORMAL,category-based priority
+PKG_0640,Groceries,Rice,Essential,72,5,No,30,2,10,0,12,54,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0641,Electronics,Laptop,Non_Essential,4,20,Yes,8,20,6,6,8,48,MEDIUM_PRIORITY,"festival demand, urgent deadline"
+PKG_0642,Gadgets,Earbuds,Non_Essential,12,60,No,8,14,3,0,6,31,NORMAL,category-based priority
+PKG_0643,Household,Toothpaste,Important,36,5,No,18,8,10,0,4,40,NORMAL,category-based priority
+PKG_0644,Documents,Passport,Life_Critical,72,20,No,45,2,6,0,4,57,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0645,Medical,Oxygen Mask,Life_Critical,4,60,No,45,20,3,0,0,68,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0646,Gifts,Crackers,Important,12,5,Yes,18,14,10,18,15,75,HIGH_PRIORITY,festival demand
+PKG_0647,Groceries,Milk,Essential,36,20,No,30,8,6,0,12,56,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0648,Electronics,Mobile Phone,Non_Essential,72,60,No,8,2,3,0,8,21,NORMAL,category-based priority
+PKG_0649,Gadgets,Smart Watch,Non_Essential,4,5,No,8,20,10,0,6,44,NORMAL,"category-based priority, urgent deadline"
+PKG_0650,Household,Detergent,Important,12,20,No,18,14,6,0,4,42,NORMAL,category-based priority
+PKG_0651,Documents,Passport,Life_Critical,36,60,Yes,45,8,3,2,4,62,MEDIUM_PRIORITY,"life-critical item, festival demand, important document"
+PKG_0652,Medical,Bandage,Life_Critical,72,5,No,45,2,10,0,0,57,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0653,Gifts,Flowers,Important,4,20,No,18,20,6,0,15,59,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0654,Groceries,Baby Food,Essential,12,60,No,30,14,3,0,12,59,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0655,Electronics,Television,Non_Essential,36,5,No,8,8,10,0,8,34,NORMAL,category-based priority
+PKG_0656,Gadgets,Bluetooth Speaker,Non_Essential,72,20,Yes,8,2,6,4,6,26,NORMAL,festival demand
+PKG_0657,Household,Bucket,Important,4,60,No,18,20,3,0,4,45,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0658,Documents,Passport,Life_Critical,12,5,No,45,14,10,0,4,73,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0659,Medical,Ventilator,Life_Critical,36,20,No,45,8,6,0,0,59,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0660,Gifts,Perfume,Important,72,60,No,18,2,3,0,15,38,NORMAL,category-based priority
+PKG_0661,Groceries,Rice,Essential,4,5,Yes,30,20,10,12,12,84,HIGH_PRIORITY,"essential item, festival demand, urgent deadline"
+PKG_0662,Electronics,Laptop,Non_Essential,12,20,No,8,14,6,0,8,36,NORMAL,category-based priority
+PKG_0663,Gadgets,Earbuds,Non_Essential,36,60,No,8,8,3,0,6,25,NORMAL,category-based priority
+PKG_0664,Household,Toothpaste,Important,72,5,No,18,2,10,0,4,34,NORMAL,category-based priority
+PKG_0665,Documents,Passport,Life_Critical,4,20,No,45,20,6,0,4,75,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0666,Medical,Insulin,Life_Critical,12,60,No,45,14,3,0,0,62,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0667,Gifts,Crackers,Important,36,5,No,18,8,10,0,15,51,MEDIUM_PRIORITY,category-based priority
+PKG_0668,Groceries,Milk,Essential,72,20,No,30,2,6,0,12,50,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0669,Electronics,Mobile Phone,Non_Essential,4,60,No,8,20,3,0,8,39,NORMAL,"category-based priority, urgent deadline"
+PKG_0670,Gadgets,Smart Watch,Non_Essential,12,5,No,8,14,10,0,6,38,NORMAL,category-based priority
+PKG_0671,Household,Detergent,Important,36,20,Yes,18,8,6,2,4,38,NORMAL,festival demand
+PKG_0672,Documents,Passport,Life_Critical,72,60,No,45,2,3,0,4,54,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0673,Medical,Oxygen Mask,Life_Critical,4,5,No,45,20,10,0,0,75,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0674,Gifts,Flowers,Important,12,20,No,18,14,6,0,15,53,MEDIUM_PRIORITY,category-based priority
+PKG_0675,Groceries,Baby Food,Essential,36,60,No,30,8,3,0,12,53,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0676,Electronics,Television,Non_Essential,72,5,Yes,8,2,10,6,8,34,NORMAL,festival demand
+PKG_0677,Gadgets,Bluetooth Speaker,Non_Essential,4,20,No,8,20,6,0,6,40,NORMAL,"category-based priority, urgent deadline"
+PKG_0678,Household,Bucket,Important,12,60,No,18,14,3,0,4,39,NORMAL,category-based priority
+PKG_0679,Documents,Passport,Life_Critical,36,5,No,45,8,10,0,4,67,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0680,Medical,Bandage,Life_Critical,72,20,No,45,2,6,0,0,53,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0681,Gifts,Perfume,Important,4,60,Yes,18,20,3,18,15,74,HIGH_PRIORITY,"festival demand, urgent deadline"
+PKG_0682,Groceries,Rice,Essential,12,5,No,30,14,10,0,12,66,HIGH_PRIORITY,"essential item, category-based priority"
+PKG_0683,Electronics,Laptop,Non_Essential,36,20,No,8,8,6,0,8,30,NORMAL,category-based priority
+PKG_0684,Gadgets,Earbuds,Non_Essential,72,60,No,8,2,3,0,6,19,NORMAL,category-based priority
+PKG_0685,Household,Toothpaste,Important,4,5,No,18,20,10,0,4,52,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0686,Documents,Passport,Life_Critical,12,20,Yes,45,14,6,2,4,71,HIGH_PRIORITY,"life-critical item, festival demand, important document"
+PKG_0687,Medical,Ventilator,Life_Critical,36,60,No,45,8,3,0,0,56,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0688,Gifts,Crackers,Important,72,5,No,18,2,10,0,15,45,MEDIUM_PRIORITY,category-based priority
+PKG_0689,Groceries,Milk,Essential,4,20,No,30,20,6,0,12,68,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0690,Electronics,Mobile Phone,Non_Essential,12,60,No,8,14,3,0,8,33,NORMAL,category-based priority
+PKG_0691,Gadgets,Smart Watch,Non_Essential,36,5,Yes,8,8,10,4,6,36,NORMAL,festival demand
+PKG_0692,Household,Detergent,Important,72,20,No,18,2,6,0,4,30,NORMAL,category-based priority
+PKG_0693,Documents,Passport,Life_Critical,4,60,No,45,20,3,0,4,72,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0694,Medical,Insulin,Life_Critical,12,5,No,45,14,10,0,0,69,HIGH_PRIORITY,"medical delivery, life-critical item"
+PKG_0695,Gifts,Flowers,Important,36,20,No,18,8,6,0,15,47,MEDIUM_PRIORITY,category-based priority
+PKG_0696,Groceries,Baby Food,Essential,72,60,Yes,30,2,3,12,12,59,MEDIUM_PRIORITY,"essential item, festival demand"
+PKG_0697,Electronics,Television,Non_Essential,4,5,No,8,20,10,0,8,46,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0698,Gadgets,Bluetooth Speaker,Non_Essential,12,20,No,8,14,6,0,6,34,NORMAL,category-based priority
+PKG_0699,Household,Bucket,Important,36,60,No,18,8,3,0,4,33,NORMAL,category-based priority
+PKG_0700,Documents,Passport,Life_Critical,72,5,No,45,2,10,0,4,61,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0701,Medical,Oxygen Mask,Life_Critical,4,20,No,45,20,6,0,0,71,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0702,Gifts,Perfume,Important,12,60,No,18,14,3,0,15,50,MEDIUM_PRIORITY,category-based priority
+PKG_0703,Groceries,Rice,Essential,36,5,No,30,8,10,0,12,60,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0704,Electronics,Laptop,Non_Essential,72,20,No,8,2,6,0,8,24,NORMAL,category-based priority
+PKG_0705,Gadgets,Earbuds,Non_Essential,4,60,No,8,20,3,0,6,37,NORMAL,"category-based priority, urgent deadline"
+PKG_0706,Household,Toothpaste,Important,12,5,Yes,18,14,10,2,4,48,MEDIUM_PRIORITY,festival demand
+PKG_0707,Documents,Passport,Life_Critical,36,20,No,45,8,6,0,4,63,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0708,Medical,Bandage,Life_Critical,72,60,No,45,2,3,0,0,50,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0709,Gifts,Crackers,Important,4,5,No,18,20,10,0,15,63,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0710,Groceries,Milk,Essential,12,20,No,30,14,6,0,12,62,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0711,Electronics,Mobile Phone,Non_Essential,36,60,Yes,8,8,3,6,8,33,NORMAL,festival demand
+PKG_0712,Gadgets,Smart Watch,Non_Essential,72,5,No,8,2,10,0,6,26,NORMAL,category-based priority
+PKG_0713,Household,Detergent,Important,4,20,No,18,20,6,0,4,48,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0714,Documents,Passport,Life_Critical,12,60,No,45,14,3,0,4,66,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0715,Medical,Ventilator,Life_Critical,36,5,No,45,8,10,0,0,63,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0716,Gifts,Flowers,Important,72,20,Yes,18,2,6,18,15,59,MEDIUM_PRIORITY,festival demand
+PKG_0717,Groceries,Baby Food,Essential,4,60,No,30,20,3,0,12,65,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0718,Electronics,Television,Non_Essential,12,5,No,8,14,10,0,8,40,NORMAL,category-based priority
+PKG_0719,Gadgets,Bluetooth Speaker,Non_Essential,36,20,No,8,8,6,0,6,28,NORMAL,category-based priority
+PKG_0720,Household,Bucket,Important,72,60,No,18,2,3,0,4,27,NORMAL,category-based priority
+PKG_0721,Documents,Passport,Life_Critical,4,5,Yes,45,20,10,2,4,81,HIGH_PRIORITY,"life-critical item, festival demand, urgent deadline, important document"
+PKG_0722,Medical,Insulin,Life_Critical,12,20,No,45,14,6,0,0,65,HIGH_PRIORITY,"medical delivery, life-critical item"
+PKG_0723,Gifts,Perfume,Important,36,60,No,18,8,3,0,15,44,NORMAL,category-based priority
+PKG_0724,Groceries,Rice,Essential,72,5,No,30,2,10,0,12,54,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0725,Electronics,Laptop,Non_Essential,4,20,No,8,20,6,0,8,42,NORMAL,"category-based priority, urgent deadline"
+PKG_0726,Gadgets,Earbuds,Non_Essential,12,60,Yes,8,14,3,4,6,35,NORMAL,festival demand
+PKG_0727,Household,Toothpaste,Important,36,5,No,18,8,10,0,4,40,NORMAL,category-based priority
+PKG_0728,Documents,Passport,Life_Critical,72,20,No,45,2,6,0,4,57,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0729,Medical,Oxygen Mask,Life_Critical,4,60,No,45,20,3,0,0,68,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0730,Gifts,Crackers,Important,12,5,No,18,14,10,0,15,57,MEDIUM_PRIORITY,category-based priority
+PKG_0731,Groceries,Milk,Essential,36,20,Yes,30,8,6,12,12,68,HIGH_PRIORITY,"essential item, festival demand"
+PKG_0732,Electronics,Mobile Phone,Non_Essential,72,60,No,8,2,3,0,8,21,NORMAL,category-based priority
+PKG_0733,Gadgets,Smart Watch,Non_Essential,4,5,No,8,20,10,0,6,44,NORMAL,"category-based priority, urgent deadline"
+PKG_0734,Household,Detergent,Important,12,20,No,18,14,6,0,4,42,NORMAL,category-based priority
+PKG_0735,Documents,Passport,Life_Critical,36,60,No,45,8,3,0,4,60,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0736,Medical,Bandage,Life_Critical,72,5,No,45,2,10,0,0,57,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0737,Gifts,Flowers,Important,4,20,No,18,20,6,0,15,59,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0738,Groceries,Baby Food,Essential,12,60,No,30,14,3,0,12,59,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0739,Electronics,Television,Non_Essential,36,5,No,8,8,10,0,8,34,NORMAL,category-based priority
+PKG_0740,Gadgets,Bluetooth Speaker,Non_Essential,72,20,No,8,2,6,0,6,22,NORMAL,category-based priority
+PKG_0741,Household,Bucket,Important,4,60,Yes,18,20,3,2,4,47,MEDIUM_PRIORITY,"festival demand, urgent deadline"
+PKG_0742,Documents,Passport,Life_Critical,12,5,No,45,14,10,0,4,73,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0743,Medical,Ventilator,Life_Critical,36,20,No,45,8,6,0,0,59,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0744,Gifts,Perfume,Important,72,60,No,18,2,3,0,15,38,NORMAL,category-based priority
+PKG_0745,Groceries,Rice,Essential,4,5,No,30,20,10,0,12,72,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0746,Electronics,Laptop,Non_Essential,12,20,Yes,8,14,6,6,8,42,NORMAL,festival demand
+PKG_0747,Gadgets,Earbuds,Non_Essential,36,60,No,8,8,3,0,6,25,NORMAL,category-based priority
+PKG_0748,Household,Toothpaste,Important,72,5,No,18,2,10,0,4,34,NORMAL,category-based priority
+PKG_0749,Documents,Passport,Life_Critical,4,20,No,45,20,6,0,4,75,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0750,Medical,Insulin,Life_Critical,12,60,No,45,14,3,0,0,62,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0751,Gifts,Crackers,Important,36,5,Yes,18,8,10,18,15,69,HIGH_PRIORITY,festival demand
+PKG_0752,Groceries,Milk,Essential,72,20,No,30,2,6,0,12,50,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0753,Electronics,Mobile Phone,Non_Essential,4,60,No,8,20,3,0,8,39,NORMAL,"category-based priority, urgent deadline"
+PKG_0754,Gadgets,Smart Watch,Non_Essential,12,5,No,8,14,10,0,6,38,NORMAL,category-based priority
+PKG_0755,Household,Detergent,Important,36,20,No,18,8,6,0,4,36,NORMAL,category-based priority
+PKG_0756,Documents,Passport,Life_Critical,72,60,Yes,45,2,3,2,4,56,MEDIUM_PRIORITY,"life-critical item, festival demand, important document"
+PKG_0757,Medical,Oxygen Mask,Life_Critical,4,5,No,45,20,10,0,0,75,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0758,Gifts,Flowers,Important,12,20,No,18,14,6,0,15,53,MEDIUM_PRIORITY,category-based priority
+PKG_0759,Groceries,Baby Food,Essential,36,60,No,30,8,3,0,12,53,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0760,Electronics,Television,Non_Essential,72,5,No,8,2,10,0,8,28,NORMAL,category-based priority
+PKG_0761,Gadgets,Bluetooth Speaker,Non_Essential,4,20,Yes,8,20,6,4,6,44,NORMAL,"festival demand, urgent deadline"
+PKG_0762,Household,Bucket,Important,12,60,No,18,14,3,0,4,39,NORMAL,category-based priority
+PKG_0763,Documents,Passport,Life_Critical,36,5,No,45,8,10,0,4,67,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0764,Medical,Bandage,Life_Critical,72,20,No,45,2,6,0,0,53,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0765,Gifts,Perfume,Important,4,60,No,18,20,3,0,15,56,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0766,Groceries,Rice,Essential,12,5,Yes,30,14,10,12,12,78,HIGH_PRIORITY,"essential item, festival demand"
+PKG_0767,Electronics,Laptop,Non_Essential,36,20,No,8,8,6,0,8,30,NORMAL,category-based priority
+PKG_0768,Gadgets,Earbuds,Non_Essential,72,60,No,8,2,3,0,6,19,NORMAL,category-based priority
+PKG_0769,Household,Toothpaste,Important,4,5,No,18,20,10,0,4,52,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0770,Documents,Passport,Life_Critical,12,20,No,45,14,6,0,4,69,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0771,Medical,Ventilator,Life_Critical,36,60,No,45,8,3,0,0,56,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0772,Gifts,Crackers,Important,72,5,No,18,2,10,0,15,45,MEDIUM_PRIORITY,category-based priority
+PKG_0773,Groceries,Milk,Essential,4,20,No,30,20,6,0,12,68,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0774,Electronics,Mobile Phone,Non_Essential,12,60,No,8,14,3,0,8,33,NORMAL,category-based priority
+PKG_0775,Gadgets,Smart Watch,Non_Essential,36,5,No,8,8,10,0,6,32,NORMAL,category-based priority
+PKG_0776,Household,Detergent,Important,72,20,Yes,18,2,6,2,4,32,NORMAL,festival demand
+PKG_0777,Documents,Passport,Life_Critical,4,60,No,45,20,3,0,4,72,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0778,Medical,Insulin,Life_Critical,12,5,No,45,14,10,0,0,69,HIGH_PRIORITY,"medical delivery, life-critical item"
+PKG_0779,Gifts,Flowers,Important,36,20,No,18,8,6,0,15,47,MEDIUM_PRIORITY,category-based priority
+PKG_0780,Groceries,Baby Food,Essential,72,60,No,30,2,3,0,12,47,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0781,Electronics,Television,Non_Essential,4,5,Yes,8,20,10,6,8,52,MEDIUM_PRIORITY,"festival demand, urgent deadline"
+PKG_0782,Gadgets,Bluetooth Speaker,Non_Essential,12,20,No,8,14,6,0,6,34,NORMAL,category-based priority
+PKG_0783,Household,Bucket,Important,36,60,No,18,8,3,0,4,33,NORMAL,category-based priority
+PKG_0784,Documents,Passport,Life_Critical,72,5,No,45,2,10,0,4,61,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0785,Medical,Oxygen Mask,Life_Critical,4,20,No,45,20,6,0,0,71,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0786,Gifts,Perfume,Important,12,60,Yes,18,14,3,18,15,68,HIGH_PRIORITY,festival demand
+PKG_0787,Groceries,Rice,Essential,36,5,No,30,8,10,0,12,60,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0788,Electronics,Laptop,Non_Essential,72,20,No,8,2,6,0,8,24,NORMAL,category-based priority
+PKG_0789,Gadgets,Earbuds,Non_Essential,4,60,No,8,20,3,0,6,37,NORMAL,"category-based priority, urgent deadline"
+PKG_0790,Household,Toothpaste,Important,12,5,No,18,14,10,0,4,46,MEDIUM_PRIORITY,category-based priority
+PKG_0791,Documents,Passport,Life_Critical,36,20,Yes,45,8,6,2,4,65,HIGH_PRIORITY,"life-critical item, festival demand, important document"
+PKG_0792,Medical,Bandage,Life_Critical,72,60,No,45,2,3,0,0,50,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0793,Gifts,Crackers,Important,4,5,No,18,20,10,0,15,63,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0794,Groceries,Milk,Essential,12,20,No,30,14,6,0,12,62,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0795,Electronics,Mobile Phone,Non_Essential,36,60,No,8,8,3,0,8,27,NORMAL,category-based priority
+PKG_0796,Gadgets,Smart Watch,Non_Essential,72,5,Yes,8,2,10,4,6,30,NORMAL,festival demand
+PKG_0797,Household,Detergent,Important,4,20,No,18,20,6,0,4,48,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0798,Documents,Passport,Life_Critical,12,60,No,45,14,3,0,4,66,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0799,Medical,Ventilator,Life_Critical,36,5,No,45,8,10,0,0,63,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0800,Gifts,Flowers,Important,72,20,No,18,2,6,0,15,41,NORMAL,category-based priority
+PKG_0801,Groceries,Baby Food,Essential,4,60,Yes,30,20,3,12,12,77,HIGH_PRIORITY,"essential item, festival demand, urgent deadline"
+PKG_0802,Electronics,Television,Non_Essential,12,5,No,8,14,10,0,8,40,NORMAL,category-based priority
+PKG_0803,Gadgets,Bluetooth Speaker,Non_Essential,36,20,No,8,8,6,0,6,28,NORMAL,category-based priority
+PKG_0804,Household,Bucket,Important,72,60,No,18,2,3,0,4,27,NORMAL,category-based priority
+PKG_0805,Documents,Passport,Life_Critical,4,5,No,45,20,10,0,4,79,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0806,Medical,Insulin,Life_Critical,12,20,No,45,14,6,0,0,65,HIGH_PRIORITY,"medical delivery, life-critical item"
+PKG_0807,Gifts,Perfume,Important,36,60,No,18,8,3,0,15,44,NORMAL,category-based priority
+PKG_0808,Groceries,Rice,Essential,72,5,No,30,2,10,0,12,54,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0809,Electronics,Laptop,Non_Essential,4,20,No,8,20,6,0,8,42,NORMAL,"category-based priority, urgent deadline"
+PKG_0810,Gadgets,Earbuds,Non_Essential,12,60,No,8,14,3,0,6,31,NORMAL,category-based priority
+PKG_0811,Household,Toothpaste,Important,36,5,Yes,18,8,10,2,4,42,NORMAL,festival demand
+PKG_0812,Documents,Passport,Life_Critical,72,20,No,45,2,6,0,4,57,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0813,Medical,Oxygen Mask,Life_Critical,4,60,No,45,20,3,0,0,68,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0814,Gifts,Crackers,Important,12,5,No,18,14,10,0,15,57,MEDIUM_PRIORITY,category-based priority
+PKG_0815,Groceries,Milk,Essential,36,20,No,30,8,6,0,12,56,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0816,Electronics,Mobile Phone,Non_Essential,72,60,Yes,8,2,3,6,8,27,NORMAL,festival demand
+PKG_0817,Gadgets,Smart Watch,Non_Essential,4,5,No,8,20,10,0,6,44,NORMAL,"category-based priority, urgent deadline"
+PKG_0818,Household,Detergent,Important,12,20,No,18,14,6,0,4,42,NORMAL,category-based priority
+PKG_0819,Documents,Passport,Life_Critical,36,60,No,45,8,3,0,4,60,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0820,Medical,Bandage,Life_Critical,72,5,No,45,2,10,0,0,57,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0821,Gifts,Flowers,Important,4,20,Yes,18,20,6,18,15,77,HIGH_PRIORITY,"festival demand, urgent deadline"
+PKG_0822,Groceries,Baby Food,Essential,12,60,No,30,14,3,0,12,59,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0823,Electronics,Television,Non_Essential,36,5,No,8,8,10,0,8,34,NORMAL,category-based priority
+PKG_0824,Gadgets,Bluetooth Speaker,Non_Essential,72,20,No,8,2,6,0,6,22,NORMAL,category-based priority
+PKG_0825,Household,Bucket,Important,4,60,No,18,20,3,0,4,45,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0826,Documents,Passport,Life_Critical,12,5,Yes,45,14,10,2,4,75,HIGH_PRIORITY,"life-critical item, festival demand, important document"
+PKG_0827,Medical,Ventilator,Life_Critical,36,20,No,45,8,6,0,0,59,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0828,Gifts,Perfume,Important,72,60,No,18,2,3,0,15,38,NORMAL,category-based priority
+PKG_0829,Groceries,Rice,Essential,4,5,No,30,20,10,0,12,72,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0830,Electronics,Laptop,Non_Essential,12,20,No,8,14,6,0,8,36,NORMAL,category-based priority
+PKG_0831,Gadgets,Earbuds,Non_Essential,36,60,Yes,8,8,3,4,6,29,NORMAL,festival demand
+PKG_0832,Household,Toothpaste,Important,72,5,No,18,2,10,0,4,34,NORMAL,category-based priority
+PKG_0833,Documents,Passport,Life_Critical,4,20,No,45,20,6,0,4,75,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0834,Medical,Insulin,Life_Critical,12,60,No,45,14,3,0,0,62,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0835,Gifts,Crackers,Important,36,5,No,18,8,10,0,15,51,MEDIUM_PRIORITY,category-based priority
+PKG_0836,Groceries,Milk,Essential,72,20,Yes,30,2,6,12,12,62,MEDIUM_PRIORITY,"essential item, festival demand"
+PKG_0837,Electronics,Mobile Phone,Non_Essential,4,60,No,8,20,3,0,8,39,NORMAL,"category-based priority, urgent deadline"
+PKG_0838,Gadgets,Smart Watch,Non_Essential,12,5,No,8,14,10,0,6,38,NORMAL,category-based priority
+PKG_0839,Household,Detergent,Important,36,20,No,18,8,6,0,4,36,NORMAL,category-based priority
+PKG_0840,Documents,Passport,Life_Critical,72,60,No,45,2,3,0,4,54,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0841,Medical,Oxygen Mask,Life_Critical,4,5,No,45,20,10,0,0,75,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0842,Gifts,Flowers,Important,12,20,No,18,14,6,0,15,53,MEDIUM_PRIORITY,category-based priority
+PKG_0843,Groceries,Baby Food,Essential,36,60,No,30,8,3,0,12,53,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0844,Electronics,Television,Non_Essential,72,5,No,8,2,10,0,8,28,NORMAL,category-based priority
+PKG_0845,Gadgets,Bluetooth Speaker,Non_Essential,4,20,No,8,20,6,0,6,40,NORMAL,"category-based priority, urgent deadline"
+PKG_0846,Household,Bucket,Important,12,60,Yes,18,14,3,2,4,41,NORMAL,festival demand
+PKG_0847,Documents,Passport,Life_Critical,36,5,No,45,8,10,0,4,67,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0848,Medical,Bandage,Life_Critical,72,20,No,45,2,6,0,0,53,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0849,Gifts,Perfume,Important,4,60,No,18,20,3,0,15,56,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0850,Groceries,Rice,Essential,12,5,No,30,14,10,0,12,66,HIGH_PRIORITY,"essential item, category-based priority"
+PKG_0851,Electronics,Laptop,Non_Essential,36,20,Yes,8,8,6,6,8,36,NORMAL,festival demand
+PKG_0852,Gadgets,Earbuds,Non_Essential,72,60,No,8,2,3,0,6,19,NORMAL,category-based priority
+PKG_0853,Household,Toothpaste,Important,4,5,No,18,20,10,0,4,52,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0854,Documents,Passport,Life_Critical,12,20,No,45,14,6,0,4,69,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0855,Medical,Ventilator,Life_Critical,36,60,No,45,8,3,0,0,56,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0856,Gifts,Crackers,Important,72,5,Yes,18,2,10,18,15,63,MEDIUM_PRIORITY,festival demand
+PKG_0857,Groceries,Milk,Essential,4,20,No,30,20,6,0,12,68,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0858,Electronics,Mobile Phone,Non_Essential,12,60,No,8,14,3,0,8,33,NORMAL,category-based priority
+PKG_0859,Gadgets,Smart Watch,Non_Essential,36,5,No,8,8,10,0,6,32,NORMAL,category-based priority
+PKG_0860,Household,Detergent,Important,72,20,No,18,2,6,0,4,30,NORMAL,category-based priority
+PKG_0861,Documents,Passport,Life_Critical,4,60,Yes,45,20,3,2,4,74,HIGH_PRIORITY,"life-critical item, festival demand, urgent deadline, important document"
+PKG_0862,Medical,Insulin,Life_Critical,12,5,No,45,14,10,0,0,69,HIGH_PRIORITY,"medical delivery, life-critical item"
+PKG_0863,Gifts,Flowers,Important,36,20,No,18,8,6,0,15,47,MEDIUM_PRIORITY,category-based priority
+PKG_0864,Groceries,Baby Food,Essential,72,60,No,30,2,3,0,12,47,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0865,Electronics,Television,Non_Essential,4,5,No,8,20,10,0,8,46,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0866,Gadgets,Bluetooth Speaker,Non_Essential,12,20,Yes,8,14,6,4,6,38,NORMAL,festival demand
+PKG_0867,Household,Bucket,Important,36,60,No,18,8,3,0,4,33,NORMAL,category-based priority
+PKG_0868,Documents,Passport,Life_Critical,72,5,No,45,2,10,0,4,61,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0869,Medical,Oxygen Mask,Life_Critical,4,20,No,45,20,6,0,0,71,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0870,Gifts,Perfume,Important,12,60,No,18,14,3,0,15,50,MEDIUM_PRIORITY,category-based priority
+PKG_0871,Groceries,Rice,Essential,36,5,Yes,30,8,10,12,12,72,HIGH_PRIORITY,"essential item, festival demand"
+PKG_0872,Electronics,Laptop,Non_Essential,72,20,No,8,2,6,0,8,24,NORMAL,category-based priority
+PKG_0873,Gadgets,Earbuds,Non_Essential,4,60,No,8,20,3,0,6,37,NORMAL,"category-based priority, urgent deadline"
+PKG_0874,Household,Toothpaste,Important,12,5,No,18,14,10,0,4,46,MEDIUM_PRIORITY,category-based priority
+PKG_0875,Documents,Passport,Life_Critical,36,20,No,45,8,6,0,4,63,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0876,Medical,Bandage,Life_Critical,72,60,No,45,2,3,0,0,50,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0877,Gifts,Crackers,Important,4,5,No,18,20,10,0,15,63,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0878,Groceries,Milk,Essential,12,20,No,30,14,6,0,12,62,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0879,Electronics,Mobile Phone,Non_Essential,36,60,No,8,8,3,0,8,27,NORMAL,category-based priority
+PKG_0880,Gadgets,Smart Watch,Non_Essential,72,5,No,8,2,10,0,6,26,NORMAL,category-based priority
+PKG_0881,Household,Detergent,Important,4,20,Yes,18,20,6,2,4,50,MEDIUM_PRIORITY,"festival demand, urgent deadline"
+PKG_0882,Documents,Passport,Life_Critical,12,60,No,45,14,3,0,4,66,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0883,Medical,Ventilator,Life_Critical,36,5,No,45,8,10,0,0,63,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0884,Gifts,Flowers,Important,72,20,No,18,2,6,0,15,41,NORMAL,category-based priority
+PKG_0885,Groceries,Baby Food,Essential,4,60,No,30,20,3,0,12,65,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0886,Electronics,Television,Non_Essential,12,5,Yes,8,14,10,6,8,46,MEDIUM_PRIORITY,festival demand
+PKG_0887,Gadgets,Bluetooth Speaker,Non_Essential,36,20,No,8,8,6,0,6,28,NORMAL,category-based priority
+PKG_0888,Household,Bucket,Important,72,60,No,18,2,3,0,4,27,NORMAL,category-based priority
+PKG_0889,Documents,Passport,Life_Critical,4,5,No,45,20,10,0,4,79,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0890,Medical,Insulin,Life_Critical,12,20,No,45,14,6,0,0,65,HIGH_PRIORITY,"medical delivery, life-critical item"
+PKG_0891,Gifts,Perfume,Important,36,60,Yes,18,8,3,18,15,62,MEDIUM_PRIORITY,festival demand
+PKG_0892,Groceries,Rice,Essential,72,5,No,30,2,10,0,12,54,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0893,Electronics,Laptop,Non_Essential,4,20,No,8,20,6,0,8,42,NORMAL,"category-based priority, urgent deadline"
+PKG_0894,Gadgets,Earbuds,Non_Essential,12,60,No,8,14,3,0,6,31,NORMAL,category-based priority
+PKG_0895,Household,Toothpaste,Important,36,5,No,18,8,10,0,4,40,NORMAL,category-based priority
+PKG_0896,Documents,Passport,Life_Critical,72,20,Yes,45,2,6,2,4,59,MEDIUM_PRIORITY,"life-critical item, festival demand, important document"
+PKG_0897,Medical,Oxygen Mask,Life_Critical,4,60,No,45,20,3,0,0,68,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0898,Gifts,Crackers,Important,12,5,No,18,14,10,0,15,57,MEDIUM_PRIORITY,category-based priority
+PKG_0899,Groceries,Milk,Essential,36,20,No,30,8,6,0,12,56,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0900,Electronics,Mobile Phone,Non_Essential,72,60,No,8,2,3,0,8,21,NORMAL,category-based priority
+PKG_0901,Gadgets,Smart Watch,Non_Essential,4,5,Yes,8,20,10,4,6,48,MEDIUM_PRIORITY,"festival demand, urgent deadline"
+PKG_0902,Household,Detergent,Important,12,20,No,18,14,6,0,4,42,NORMAL,category-based priority
+PKG_0903,Documents,Passport,Life_Critical,36,60,No,45,8,3,0,4,60,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0904,Medical,Bandage,Life_Critical,72,5,No,45,2,10,0,0,57,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0905,Gifts,Flowers,Important,4,20,No,18,20,6,0,15,59,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0906,Groceries,Baby Food,Essential,12,60,Yes,30,14,3,12,12,71,HIGH_PRIORITY,"essential item, festival demand"
+PKG_0907,Electronics,Television,Non_Essential,36,5,No,8,8,10,0,8,34,NORMAL,category-based priority
+PKG_0908,Gadgets,Bluetooth Speaker,Non_Essential,72,20,No,8,2,6,0,6,22,NORMAL,category-based priority
+PKG_0909,Household,Bucket,Important,4,60,No,18,20,3,0,4,45,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0910,Documents,Passport,Life_Critical,12,5,No,45,14,10,0,4,73,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0911,Medical,Ventilator,Life_Critical,36,20,No,45,8,6,0,0,59,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0912,Gifts,Perfume,Important,72,60,No,18,2,3,0,15,38,NORMAL,category-based priority
+PKG_0913,Groceries,Rice,Essential,4,5,No,30,20,10,0,12,72,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0914,Electronics,Laptop,Non_Essential,12,20,No,8,14,6,0,8,36,NORMAL,category-based priority
+PKG_0915,Gadgets,Earbuds,Non_Essential,36,60,No,8,8,3,0,6,25,NORMAL,category-based priority
+PKG_0916,Household,Toothpaste,Important,72,5,Yes,18,2,10,2,4,36,NORMAL,festival demand
+PKG_0917,Documents,Passport,Life_Critical,4,20,No,45,20,6,0,4,75,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0918,Medical,Insulin,Life_Critical,12,60,No,45,14,3,0,0,62,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0919,Gifts,Crackers,Important,36,5,No,18,8,10,0,15,51,MEDIUM_PRIORITY,category-based priority
+PKG_0920,Groceries,Milk,Essential,72,20,No,30,2,6,0,12,50,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0921,Electronics,Mobile Phone,Non_Essential,4,60,Yes,8,20,3,6,8,45,MEDIUM_PRIORITY,"festival demand, urgent deadline"
+PKG_0922,Gadgets,Smart Watch,Non_Essential,12,5,No,8,14,10,0,6,38,NORMAL,category-based priority
+PKG_0923,Household,Detergent,Important,36,20,No,18,8,6,0,4,36,NORMAL,category-based priority
+PKG_0924,Documents,Passport,Life_Critical,72,60,No,45,2,3,0,4,54,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0925,Medical,Oxygen Mask,Life_Critical,4,5,No,45,20,10,0,0,75,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0926,Gifts,Flowers,Important,12,20,Yes,18,14,6,18,15,71,HIGH_PRIORITY,festival demand
+PKG_0927,Groceries,Baby Food,Essential,36,60,No,30,8,3,0,12,53,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0928,Electronics,Television,Non_Essential,72,5,No,8,2,10,0,8,28,NORMAL,category-based priority
+PKG_0929,Gadgets,Bluetooth Speaker,Non_Essential,4,20,No,8,20,6,0,6,40,NORMAL,"category-based priority, urgent deadline"
+PKG_0930,Household,Bucket,Important,12,60,No,18,14,3,0,4,39,NORMAL,category-based priority
+PKG_0931,Documents,Passport,Life_Critical,36,5,Yes,45,8,10,2,4,69,HIGH_PRIORITY,"life-critical item, festival demand, important document"
+PKG_0932,Medical,Bandage,Life_Critical,72,20,No,45,2,6,0,0,53,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0933,Gifts,Perfume,Important,4,60,No,18,20,3,0,15,56,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0934,Groceries,Rice,Essential,12,5,No,30,14,10,0,12,66,HIGH_PRIORITY,"essential item, category-based priority"
+PKG_0935,Electronics,Laptop,Non_Essential,36,20,No,8,8,6,0,8,30,NORMAL,category-based priority
+PKG_0936,Gadgets,Earbuds,Non_Essential,72,60,Yes,8,2,3,4,6,23,NORMAL,festival demand
+PKG_0937,Household,Toothpaste,Important,4,5,No,18,20,10,0,4,52,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0938,Documents,Passport,Life_Critical,12,20,No,45,14,6,0,4,69,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0939,Medical,Ventilator,Life_Critical,36,60,No,45,8,3,0,0,56,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0940,Gifts,Crackers,Important,72,5,No,18,2,10,0,15,45,MEDIUM_PRIORITY,category-based priority
+PKG_0941,Groceries,Milk,Essential,4,20,Yes,30,20,6,12,12,80,HIGH_PRIORITY,"essential item, festival demand, urgent deadline"
+PKG_0942,Electronics,Mobile Phone,Non_Essential,12,60,No,8,14,3,0,8,33,NORMAL,category-based priority
+PKG_0943,Gadgets,Smart Watch,Non_Essential,36,5,No,8,8,10,0,6,32,NORMAL,category-based priority
+PKG_0944,Household,Detergent,Important,72,20,No,18,2,6,0,4,30,NORMAL,category-based priority
+PKG_0945,Documents,Passport,Life_Critical,4,60,No,45,20,3,0,4,72,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0946,Medical,Insulin,Life_Critical,12,5,No,45,14,10,0,0,69,HIGH_PRIORITY,"medical delivery, life-critical item"
+PKG_0947,Gifts,Flowers,Important,36,20,No,18,8,6,0,15,47,MEDIUM_PRIORITY,category-based priority
+PKG_0948,Groceries,Baby Food,Essential,72,60,No,30,2,3,0,12,47,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0949,Electronics,Television,Non_Essential,4,5,No,8,20,10,0,8,46,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0950,Gadgets,Bluetooth Speaker,Non_Essential,12,20,No,8,14,6,0,6,34,NORMAL,category-based priority
+PKG_0951,Household,Bucket,Important,36,60,Yes,18,8,3,2,4,35,NORMAL,festival demand
+PKG_0952,Documents,Passport,Life_Critical,72,5,No,45,2,10,0,4,61,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0953,Medical,Oxygen Mask,Life_Critical,4,20,No,45,20,6,0,0,71,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0954,Gifts,Perfume,Important,12,60,No,18,14,3,0,15,50,MEDIUM_PRIORITY,category-based priority
+PKG_0955,Groceries,Rice,Essential,36,5,No,30,8,10,0,12,60,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0956,Electronics,Laptop,Non_Essential,72,20,Yes,8,2,6,6,8,30,NORMAL,festival demand
+PKG_0957,Gadgets,Earbuds,Non_Essential,4,60,No,8,20,3,0,6,37,NORMAL,"category-based priority, urgent deadline"
+PKG_0958,Household,Toothpaste,Important,12,5,No,18,14,10,0,4,46,MEDIUM_PRIORITY,category-based priority
+PKG_0959,Documents,Passport,Life_Critical,36,20,No,45,8,6,0,4,63,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0960,Medical,Bandage,Life_Critical,72,60,No,45,2,3,0,0,50,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0961,Gifts,Crackers,Important,4,5,Yes,18,20,10,18,15,81,HIGH_PRIORITY,"festival demand, urgent deadline"
+PKG_0962,Groceries,Milk,Essential,12,20,No,30,14,6,0,12,62,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0963,Electronics,Mobile Phone,Non_Essential,36,60,No,8,8,3,0,8,27,NORMAL,category-based priority
+PKG_0964,Gadgets,Smart Watch,Non_Essential,72,5,No,8,2,10,0,6,26,NORMAL,category-based priority
+PKG_0965,Household,Detergent,Important,4,20,No,18,20,6,0,4,48,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0966,Documents,Passport,Life_Critical,12,60,Yes,45,14,3,2,4,68,HIGH_PRIORITY,"life-critical item, festival demand, important document"
+PKG_0967,Medical,Ventilator,Life_Critical,36,5,No,45,8,10,0,0,63,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0968,Gifts,Flowers,Important,72,20,No,18,2,6,0,15,41,NORMAL,category-based priority
+PKG_0969,Groceries,Baby Food,Essential,4,60,No,30,20,3,0,12,65,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0970,Electronics,Television,Non_Essential,12,5,No,8,14,10,0,8,40,NORMAL,category-based priority
+PKG_0971,Gadgets,Bluetooth Speaker,Non_Essential,36,20,Yes,8,8,6,4,6,32,NORMAL,festival demand
+PKG_0972,Household,Bucket,Important,72,60,No,18,2,3,0,4,27,NORMAL,category-based priority
+PKG_0973,Documents,Passport,Life_Critical,4,5,No,45,20,10,0,4,79,HIGH_PRIORITY,"life-critical item, category-based priority, urgent deadline, important document"
+PKG_0974,Medical,Insulin,Life_Critical,12,20,No,45,14,6,0,0,65,HIGH_PRIORITY,"medical delivery, life-critical item"
+PKG_0975,Gifts,Perfume,Important,36,60,No,18,8,3,0,15,44,NORMAL,category-based priority
+PKG_0976,Groceries,Rice,Essential,72,5,Yes,30,2,10,12,12,66,HIGH_PRIORITY,"essential item, festival demand"
+PKG_0977,Electronics,Laptop,Non_Essential,4,20,No,8,20,6,0,8,42,NORMAL,"category-based priority, urgent deadline"
+PKG_0978,Gadgets,Earbuds,Non_Essential,12,60,No,8,14,3,0,6,31,NORMAL,category-based priority
+PKG_0979,Household,Toothpaste,Important,36,5,No,18,8,10,0,4,40,NORMAL,category-based priority
+PKG_0980,Documents,Passport,Life_Critical,72,20,No,45,2,6,0,4,57,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0981,Medical,Oxygen Mask,Life_Critical,4,60,No,45,20,3,0,0,68,HIGH_PRIORITY,"medical delivery, life-critical item, urgent deadline"
+PKG_0982,Gifts,Crackers,Important,12,5,No,18,14,10,0,15,57,MEDIUM_PRIORITY,category-based priority
+PKG_0983,Groceries,Milk,Essential,36,20,No,30,8,6,0,12,56,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0984,Electronics,Mobile Phone,Non_Essential,72,60,No,8,2,3,0,8,21,NORMAL,category-based priority
+PKG_0985,Gadgets,Smart Watch,Non_Essential,4,5,No,8,20,10,0,6,44,NORMAL,"category-based priority, urgent deadline"
+PKG_0986,Household,Detergent,Important,12,20,Yes,18,14,6,2,4,44,NORMAL,festival demand
+PKG_0987,Documents,Passport,Life_Critical,36,60,No,45,8,3,0,4,60,MEDIUM_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0988,Medical,Bandage,Life_Critical,72,5,No,45,2,10,0,0,57,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0989,Gifts,Flowers,Important,4,20,No,18,20,6,0,15,59,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0990,Groceries,Baby Food,Essential,12,60,No,30,14,3,0,12,59,MEDIUM_PRIORITY,"essential item, category-based priority"
+PKG_0991,Electronics,Television,Non_Essential,36,5,Yes,8,8,10,6,8,40,NORMAL,festival demand
+PKG_0992,Gadgets,Bluetooth Speaker,Non_Essential,72,20,No,8,2,6,0,6,22,NORMAL,category-based priority
+PKG_0993,Household,Bucket,Important,4,60,No,18,20,3,0,4,45,MEDIUM_PRIORITY,"category-based priority, urgent deadline"
+PKG_0994,Documents,Passport,Life_Critical,12,5,No,45,14,10,0,4,73,HIGH_PRIORITY,"life-critical item, category-based priority, important document"
+PKG_0995,Medical,Ventilator,Life_Critical,36,20,No,45,8,6,0,0,59,MEDIUM_PRIORITY,"medical delivery, life-critical item"
+PKG_0996,Gifts,Perfume,Important,72,60,Yes,18,2,3,18,15,56,MEDIUM_PRIORITY,festival demand
+PKG_0997,Groceries,Rice,Essential,4,5,No,30,20,10,0,12,72,HIGH_PRIORITY,"essential item, category-based priority, urgent deadline"
+PKG_0998,Electronics,Laptop,Non_Essential,12,20,No,8,14,6,0,8,36,NORMAL,category-based priority
+PKG_0999,Gadgets,Earbuds,Non_Essential,36,60,No,8,8,3,0,6,25,NORMAL,category-based priority
+PKG_1000,Household,Toothpaste,Important,72,5,No,18,2,10,0,4,34,NORMAL,category-based priority
